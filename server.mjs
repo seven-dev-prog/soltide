@@ -122,9 +122,14 @@ function scannerBody() {
 }
 
 async function tokenDetail(mint, poolAddress) {
-  const knownPool = snapshot.pools.find((p) =>
+  // The scanner pool saves a call only while it is fresh. A bundled snapshot
+  // can be hours old, and its price/reserve must not be re-dated as a detail
+  // fetched now (accuracy audit 12 Dec): past 15 minutes the adapter fetches
+  // the pool (or the token's top pools) fresh, one extra call.
+  const snapshotFresh = Date.now() - (Date.parse(snapshot.fetchedAt) || 0) <= 15 * 60_000;
+  const knownPool = snapshotFresh ? snapshot.pools.find((p) =>
     (poolAddress ? p.poolAddress === poolAddress
-                 : p.base?.mint === mint)) || null;
+                 : p.base?.mint === mint)) || null : null;
   // Smart-money discovery shortlist: other liquid scanner tokens, best 24h
   // volume first. The adapter caps this at 3 extra top-trader calls.
   const shortlistMints = [...new Map(snapshot.pools
