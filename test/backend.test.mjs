@@ -401,3 +401,13 @@ test("regression: exact duplicate trade row counted once in every flow", () => {
   assert.equal(trades.length, 2); // cohort flow sums these rows directly
   assert.equal(trades.reduce((sum, t) => sum + t.volumeUsd, 0), 1200);
 });
+
+test("regression: top_pools pool keeps DEX and quote labels", () => {
+  const p = poolPayload();
+  p.included = [p.data[0]]; // no token/dex rows, as live top_pools returns
+  p.data = { attributes: { symbol: "TIDE" } };
+  const pool = normalizePools(p, "t")[0];
+  assert.equal(pool.dexName, "PumpSwap");
+  assert.equal(pool.base.symbol, "TIDE");
+  assert.equal(pool.quote.symbol, "SOL");
+});
