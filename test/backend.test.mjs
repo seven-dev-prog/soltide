@@ -11,7 +11,7 @@ import { join } from "node:path";
 import { fetchSnapshot, fetchTokenDetail, isBase58, normalizePools,
          normalizeTokenInfo, normalizeTopHolders, normalizeTrades, num }
   from "../lib/coingecko.mjs";
-import { qualifyWallet, walletStats } from "../lib/analytics.mjs";
+import { analyzeDetail, qualifyWallet, walletStats } from "../lib/analytics.mjs";
 
 const MINT = "A".repeat(32), QUOTE = "B".repeat(32), POOL = "C".repeat(32);
 const W1 = "D".repeat(32), W2 = "E".repeat(32), OTHER = "F".repeat(32);
@@ -226,6 +226,12 @@ test("Analyst detail: holders, unsupported liquidity DEX, cohort flow", async ()
   assert.equal(d.holdersChart[1].count, 1400);
   assert.equal(d.topHolders[0].percentage, 12.5);
   assert.equal(d.meta.panels.liquidityEvents.status, "unsupported");
+  // Accuracy audit 12 Dec: unsupported must stay null (unknown). [] was read
+  // by analytics as an observed "0 events", scoring a measured clean 0 and
+  // inflating Data Confidence for every Orca/Raydium pool.
+  assert.equal(d.liquidityEvents, null);
+  assert.equal(analyzeDetail({ mint: MINT, pool: d.pool, liquidityEvents: d.liquidityEvents })
+    .risk.components.find((c) => c.key === "liquidity_events").status, "missing");
   assert.equal(d.smartMoney.status, "ok");
   const w1 = d.smartMoney.cohort.find((c) => c.wallet === W1);
   assert.equal(w1.qualified, true);
@@ -386,4 +392,12 @@ test("regressions: RPC honesty and pool resolution", async () => {
   await assert.rejects(fetchTokenDetail({ mint: OTHER }, {}, { delayMs: 0,
     fetchImpl: async () => res({ data: { attributes: { symbol: "X" } },
       included: [p.data[0], ...p.included] }) }), /no tracked Solana pool/);
+});
+
+test("regression: exact duplicate trade row counted once in every flow", () => {
+  const row = tradeRow(W1, QUOTE, MINT, 1000, "2026-12-12T01:10:00Z");
+  const trades = normalizeTrades({ data: [row, structuredClone(row),
+    tradeRow(W1, MINT, QUOTE, 200, "2026-12-12T01:20:00Z")] }, MINT);
+  assert.equal(trades.length, 2); // cohort flow sums these rows directly
+  assert.equal(trades.reduce((sum, t) => sum + t.volumeUsd, 0), 1200);
 });

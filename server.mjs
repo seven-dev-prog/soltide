@@ -7,6 +7,7 @@ import { createServer } from "node:http";
 import { readFile, realpath, writeFile, rename, mkdir } from "node:fs/promises";
 import { dirname, extname, join, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
+import { gzipSync } from "node:zlib";
 import { APP_NAME, InputError, RateLimited, config, fetchSnapshot,
          fetchTokenDetail, isBase58 } from "./lib/coingecko.mjs";
 import { analyzeDetail, screenPool } from "./lib/analytics.mjs";
@@ -88,16 +89,27 @@ const detailInFlight = new Map();
 let detailGeneration = 0; // bumped by refresh
 
 function send(res, status, body, type = "application/json", extra = {}) {
+  // The scanner JSON is ~700KB of evidence text; gzip cuts it to a fraction
+  // on slow connections. Only when the client asked for it, never for HEAD.
+  const size = typeof body === "string" || Buffer.isBuffer(body) ? body.length : 0;
+  if (size > 1024 && /json|text|javascript|svg/.test(type)
+      && /\bgzip\b/.test(res.req.headers["accept-encoding"] || "")) {
+    body = gzipSync(body);
+    extra = { ...extra, "content-encoding": "gzip", vary: "accept-encoding" };
+  }
   res.writeHead(status, { "content-type": type, "cache-control": "no-store", ...HEADERS, ...extra });
   res.end(res.req.method === "HEAD" ? undefined : body);
 }
 const json = (res, status, obj, extra) => send(res, status, JSON.stringify(obj), "application/json", extra);
 
+let scannerCache = null; // {snapshot, origin, text} — rebuilt only on refresh
 function scannerBody() {
+  if (scannerCache?.snapshot === snapshot && scannerCache.origin === snapshotOrigin)
+    return scannerCache.body;
   // Screen against the snapshot's own clock, so pool age and freshness in a
   // cached snapshot are never quietly re-dated to "now".
   const nowMs = Date.parse(snapshot.fetchedAt) || Date.now();
-  return {
+  const body = {
     meta: { mode: snapshot.mode, serverMode: config().mode,
             fetchedAt: snapshot.fetchedAt, sources: snapshot.sources,
             notes: snapshot.notes, apiCalls: snapshot.apiCalls,
@@ -105,6 +117,8 @@ function scannerBody() {
     sol: snapshot.sol,
     pools: snapshot.pools.map((p) => ({ ...p, screen: screenPool(p, nowMs) })),
   };
+  scannerCache = { snapshot, origin: snapshotOrigin, body };
+  return body;
 }
 
 async function tokenDetail(mint, poolAddress) {
