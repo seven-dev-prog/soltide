@@ -1,0 +1,3605 @@
+{
+  "kind": "real-cached-snapshot",
+  "fetchedAt": "2026-12-12T01:48:47.000Z",
+  "mode": "keyless",
+  "network": "solana",
+  "sources": [
+    "GeckoTerminal onchain: GET /networks/solana/trending_pools?include=base_token,quote_token,dex (pages 1-2)",
+    "CoinGecko: GET /coins/markets?vs_currency=usd&ids=solana,<mapped base tokens>"
+  ],
+  "apiCalls": [
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?include=base_token,quote_token,dex&page=1",
+      "status": 200,
+      "at": "2026-12-12T01:48:45.160Z"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?include=base_token,quote_token,dex&page=2",
+      "status": 200,
+      "at": "2026-12-12T01:48:45.985Z"
+    },
+    {
+      "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=solana%2Cpunch-2%2Cnietzschean-penguin%2Cquantum-pepe%2Ctwostrangers%2Clean-directory%2Csuper-inu-2%2Cponke%2Cclaudia-2%2Cetchy%2Caliens-are-real%2Cni-hao-cat-2%2Cstonk-3%2Cjustice-for-poppy%2Ccrypto-of-thrones%2Cfiona-the-hippo%2Cact-i-the-ai-prophecy%2Comnibridge-bridged-zcash-solana%2Ccat-wif-sword-2%2Csuzy%2Cdogwifjob%2Cfunny-money-2%2Cjimmy-rustles%2Copenai-prestocks-2%2Cspacex-backpack-securities%2Ctung-tung-tung-sahur-2%2Cthe-black-bull%2Ckamino%2Cpois%2Cagenc%2Copium-bird&per_page=250&page=1",
+      "status": 200,
+      "at": "2026-12-12T01:48:46.994Z"
+    }
+  ],
+  "notes": [],
+  "sol": {
+    "priceUsd": 57.62,
+    "marketCapUsd": 34236991945,
+    "totalVolumeUsd": 3285530541,
+    "priceChange24hPct": -1.19745,
+    "lastUpdated": "2026-12-12T01:47:42.000Z"
+  },
+  "pools": [
+    {
+      "poolAddress": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "name": "Punch / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+        "symbol": "Punch",
+        "name": "パンチ",
+        "coingeckoId": "punch-2"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.0027512710940540215,
+      "fdvUsd": 2750398.29332327,
+      "marketCapUsd": 2750398.45703695,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 358432.9121,
+      "poolCreatedAt": "2026-02-05T09:01:05Z",
+      "volumeUsd": {
+        "m5": 3693.0802967527,
+        "m15": 20098.8692479915,
+        "m30": 45571.7718946225,
+        "h1": 107326.116099003,
+        "h6": 1404740.65405667,
+        "h24": 14624617.4221325
+      },
+      "priceChangePct": {
+        "m5": -0.925,
+        "m15": 1.867,
+        "m30": 7.489,
+        "h1": -0.433,
+        "h6": -18.936,
+        "h24": 545.098
+      },
+      "transactions": {
+        "m5": {
+          "buys": 18,
+          "sells": 16,
+          "buyers": 12,
+          "sellers": 15
+        },
+        "m15": {
+          "buys": 91,
+          "sells": 85,
+          "buyers": 54,
+          "sellers": 66
+        },
+        "m30": {
+          "buys": 224,
+          "sells": 204,
+          "buyers": 140,
+          "sellers": 151
+        },
+        "h1": {
+          "buys": 580,
+          "sells": 399,
+          "buyers": 319,
+          "sellers": 270
+        },
+        "h6": {
+          "buys": 8007,
+          "sells": 6569,
+          "buyers": 2379,
+          "sellers": 2594
+        },
+        "h24": {
+          "buys": 83810,
+          "sells": 62257,
+          "buyers": 17428,
+          "sellers": 14039
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": {
+        "id": "punch-2",
+        "marketCapUsd": 2788189,
+        "fdvUsd": 2788189,
+        "rank": 1824,
+        "totalVolumeUsd": 17230835,
+        "priceUsd": 0.00278907,
+        "priceChange24hPct": 585.02915,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
+      "name": "PENGUIN / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+        "symbol": "PENGUIN",
+        "name": "Nietzschean Penguin",
+        "coingeckoId": "nietzschean-penguin"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.0005661112432189674,
+      "fdvUsd": 566430.601627691,
+      "marketCapUsd": 566430.601627691,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 129793.3031,
+      "poolCreatedAt": "2026-01-16T19:29:12Z",
+      "volumeUsd": {
+        "m5": 356.7377070877,
+        "m15": 5136.9723703484,
+        "m30": 7702.6772978334,
+        "h1": 10259.0843386707,
+        "h6": 80401.4977953541,
+        "h24": 537073.127926787
+      },
+      "priceChangePct": {
+        "m5": -1.037,
+        "m15": -2.487,
+        "m30": 6.055,
+        "h1": 8.564,
+        "h6": -13.093,
+        "h24": 115.036
+      },
+      "transactions": {
+        "m5": {
+          "buys": 2,
+          "sells": 7,
+          "buyers": 1,
+          "sellers": 7
+        },
+        "m15": {
+          "buys": 18,
+          "sells": 29,
+          "buyers": 13,
+          "sellers": 28
+        },
+        "m30": {
+          "buys": 29,
+          "sells": 57,
+          "buyers": 22,
+          "sellers": 47
+        },
+        "h1": {
+          "buys": 44,
+          "sells": 79,
+          "buyers": 35,
+          "sellers": 63
+        },
+        "h6": {
+          "buys": 734,
+          "sells": 608,
+          "buyers": 396,
+          "sellers": 317
+        },
+        "h24": {
+          "buys": 3738,
+          "sells": 3078,
+          "buyers": 1478,
+          "sellers": 1151
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": {
+        "id": "nietzschean-penguin",
+        "marketCapUsd": 560854,
+        "fdvUsd": 560854,
+        "rank": 3232,
+        "totalVolumeUsd": 754161,
+        "priceUsd": 0.00056092,
+        "priceChange24hPct": 110.50378,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+      "name": "QEPE / WBTC",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+        "symbol": "QEPE",
+        "name": "Quantum Pepe",
+        "coingeckoId": "quantum-pepe"
+      },
+      "quote": {
+        "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "symbol": "WBTC",
+        "name": "Wrapped BTC (Wormhole)"
+      },
+      "priceUsd": 0.0002494696373234119,
+      "fdvUsd": 240999.694506154,
+      "marketCapUsd": null,
+      "marketCapSource": null,
+      "reserveUsd": 52338.3043,
+      "poolCreatedAt": "2026-12-09T23:20:45Z",
+      "volumeUsd": {
+        "m5": 1297.3603636016,
+        "m15": 3827.0731566586,
+        "m30": 12242.8888321133,
+        "h1": 23469.1594557749,
+        "h6": 128069.187025476,
+        "h24": 932347.83074562
+      },
+      "priceChangePct": {
+        "m5": 0.675,
+        "m15": 3.509,
+        "m30": 16.385,
+        "h1": 23.486,
+        "h6": -20.391,
+        "h24": -20.844
+      },
+      "transactions": {
+        "m5": {
+          "buys": 18,
+          "sells": 7,
+          "buyers": 12,
+          "sellers": 7
+        },
+        "m15": {
+          "buys": 66,
+          "sells": 26,
+          "buyers": 33,
+          "sellers": 23
+        },
+        "m30": {
+          "buys": 138,
+          "sells": 86,
+          "buyers": 79,
+          "sellers": 66
+        },
+        "h1": {
+          "buys": 287,
+          "sells": 155,
+          "buyers": 133,
+          "sellers": 105
+        },
+        "h6": {
+          "buys": 1526,
+          "sells": 869,
+          "buyers": 457,
+          "sellers": 447
+        },
+        "h24": {
+          "buys": 9603,
+          "sells": 6343,
+          "buyers": 2201,
+          "sellers": 2477
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": {
+        "id": "quantum-pepe",
+        "marketCapUsd": null,
+        "fdvUsd": 247348,
+        "rank": null,
+        "totalVolumeUsd": 1102677,
+        "priceUsd": 0.00025604,
+        "priceChange24hPct": null,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+      "name": "TWO / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+        "symbol": "TWO",
+        "name": "TwoStrangers",
+        "coingeckoId": "twostrangers"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.0012195697081258687,
+      "fdvUsd": 1219136.81351537,
+      "marketCapUsd": 1219136.91174571,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 92834.7596,
+      "poolCreatedAt": "2026-12-09T12:10:13Z",
+      "volumeUsd": {
+        "m5": 1331.0586857112,
+        "m15": 4047.0816613624,
+        "m30": 14390.3985161013,
+        "h1": 46996.4097858774,
+        "h6": 642724.299079211,
+        "h24": 2051780.82474752
+      },
+      "priceChangePct": {
+        "m5": -2.43,
+        "m15": -1.263,
+        "m30": 2.319,
+        "h1": -4.027,
+        "h6": 5.607,
+        "h24": -15.262
+      },
+      "transactions": {
+        "m5": {
+          "buys": 3,
+          "sells": 9,
+          "buyers": 3,
+          "sellers": 7
+        },
+        "m15": {
+          "buys": 18,
+          "sells": 39,
+          "buyers": 16,
+          "sellers": 26
+        },
+        "m30": {
+          "buys": 110,
+          "sells": 175,
+          "buyers": 64,
+          "sellers": 119
+        },
+        "h1": {
+          "buys": 347,
+          "sells": 399,
+          "buyers": 190,
+          "sellers": 227
+        },
+        "h6": {
+          "buys": 4368,
+          "sells": 4404,
+          "buyers": 1391,
+          "sellers": 1539
+        },
+        "h24": {
+          "buys": 15265,
+          "sells": 14234,
+          "buyers": 3844,
+          "sellers": 4170
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": {
+        "id": "twostrangers",
+        "marketCapUsd": 1265635,
+        "fdvUsd": 1265635,
+        "rank": 2445,
+        "totalVolumeUsd": 3944251,
+        "priceUsd": 0.00131981,
+        "priceChange24hPct": -13.56267,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
+      "name": "CALYPSO / ANT",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+        "symbol": "CALYPSO",
+        "name": "Claudeligula",
+        "coingeckoId": null
+      },
+      "quote": {
+        "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+        "symbol": "ANT",
+        "name": "Anthropic - Backpack Securities"
+      },
+      "priceUsd": 0.0016998000218453003,
+      "fdvUsd": 1648672.82574536,
+      "marketCapUsd": null,
+      "marketCapSource": null,
+      "reserveUsd": 128527.9445,
+      "poolCreatedAt": "2026-12-11T20:10:12Z",
+      "volumeUsd": {
+        "m5": 11661.1191676271,
+        "m15": 49981.8072424904,
+        "m30": 207927.72539547,
+        "h1": 431638.69470175,
+        "h6": 5717106.54528587,
+        "h24": 5717106.54528587
+      },
+      "priceChangePct": {
+        "m5": 3.711,
+        "m15": 3.223,
+        "m30": 7.918,
+        "h1": 54.332,
+        "h6": 3949.048,
+        "h24": 3949.048
+      },
+      "transactions": {
+        "m5": {
+          "buys": 72,
+          "sells": 89,
+          "buyers": 39,
+          "sellers": 68
+        },
+        "m15": {
+          "buys": 479,
+          "sells": 404,
+          "buyers": 242,
+          "sellers": 250
+        },
+        "m30": {
+          "buys": 1494,
+          "sells": 1205,
+          "buyers": 705,
+          "sellers": 640
+        },
+        "h1": {
+          "buys": 2746,
+          "sells": 2501,
+          "buyers": 1147,
+          "sellers": 1054
+        },
+        "h6": {
+          "buys": 50683,
+          "sells": 42535,
+          "buyers": 10950,
+          "sellers": 8526
+        },
+        "h24": {
+          "buys": 50683,
+          "sells": 42535,
+          "buyers": 10950,
+          "sellers": 8526
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": null
+    },
+    {
+      "poolAddress": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
+      "name": "MOONCAT / WBTC",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+        "symbol": "MOONCAT",
+        "name": "MOONCAT",
+        "coingeckoId": null
+      },
+      "quote": {
+        "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "symbol": "WBTC",
+        "name": "Wrapped BTC (Wormhole)"
+      },
+      "priceUsd": 0.00019746984485350758,
+      "fdvUsd": 193715.935177147,
+      "marketCapUsd": null,
+      "marketCapSource": null,
+      "reserveUsd": 43706.8413,
+      "poolCreatedAt": "2026-12-11T01:02:09Z",
+      "volumeUsd": {
+        "m5": 505.0595485952,
+        "m15": 8357.7900399024,
+        "m30": 15212.9568196773,
+        "h1": 25098.0423403561,
+        "h6": 164298.333863117,
+        "h24": 2711262.85727804
+      },
+      "priceChangePct": {
+        "m5": 2.651,
+        "m15": -8.204,
+        "m30": 17.281,
+        "h1": 7.41,
+        "h6": -18.506,
+        "h24": -66.353
+      },
+      "transactions": {
+        "m5": {
+          "buys": 2,
+          "sells": 5,
+          "buyers": 2,
+          "sellers": 5
+        },
+        "m15": {
+          "buys": 53,
+          "sells": 37,
+          "buyers": 36,
+          "sellers": 29
+        },
+        "m30": {
+          "buys": 89,
+          "sells": 97,
+          "buyers": 48,
+          "sellers": 72
+        },
+        "h1": {
+          "buys": 199,
+          "sells": 180,
+          "buyers": 101,
+          "sellers": 125
+        },
+        "h6": {
+          "buys": 1595,
+          "sells": 1394,
+          "buyers": 595,
+          "sellers": 765
+        },
+        "h24": {
+          "buys": 27886,
+          "sells": 20976,
+          "buyers": 6819,
+          "sellers": 6814
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": null
+    },
+    {
+      "poolAddress": "8M5d7mEbAaGd6TZaQU96M15XHqevJAe8iUdHvdqazdjJ",
+      "name": "パンチ / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump",
+        "symbol": "パンチ",
+        "name": "Justice for punch",
+        "coingeckoId": null
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.00004733759123877541,
+      "fdvUsd": 46526.742939568,
+      "marketCapUsd": null,
+      "marketCapSource": null,
+      "reserveUsd": 16051.4622,
+      "poolCreatedAt": "2026-12-11T08:32:45Z",
+      "volumeUsd": {
+        "m5": 62.2667436744,
+        "m15": 1380.7596956683,
+        "m30": 4310.2835827269,
+        "h1": 6956.3205266128,
+        "h6": 110355.060454674,
+        "h24": 2541488.71037811
+      },
+      "priceChangePct": {
+        "m5": -1.428,
+        "m15": -1.793,
+        "m30": 2.641,
+        "h1": 3.837,
+        "h6": -8.408,
+        "h24": 98.377
+      },
+      "transactions": {
+        "m5": {
+          "buys": 1,
+          "sells": 4,
+          "buyers": 1,
+          "sellers": 4
+        },
+        "m15": {
+          "buys": 22,
+          "sells": 16,
+          "buyers": 15,
+          "sellers": 15
+        },
+        "m30": {
+          "buys": 49,
+          "sells": 56,
+          "buyers": 37,
+          "sellers": 48
+        },
+        "h1": {
+          "buys": 90,
+          "sells": 90,
+          "buyers": 64,
+          "sellers": 67
+        },
+        "h6": {
+          "buys": 1749,
+          "sells": 1408,
+          "buyers": 639,
+          "sellers": 699
+        },
+        "h24": {
+          "buys": 31617,
+          "sells": 25150,
+          "buyers": 6437,
+          "sellers": 5763
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": null
+    },
+    {
+      "poolAddress": "DigUmC14GLt7egv9Tg37qrb4AggPoytumMQd1zNK3PEM",
+      "name": "PUNCH / STONK",
+      "dexId": "raydium",
+      "dexName": "Raydium",
+      "base": {
+        "mint": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
+        "symbol": "PUNCH",
+        "name": "Remember Punch",
+        "coingeckoId": null
+      },
+      "quote": {
+        "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+        "symbol": "STONK",
+        "name": "STONK"
+      },
+      "priceUsd": 0.00008385751959897681,
+      "fdvUsd": 83857.5196,
+      "marketCapUsd": null,
+      "marketCapSource": null,
+      "reserveUsd": 20043.8924,
+      "poolCreatedAt": "2026-12-11T09:06:49Z",
+      "volumeUsd": {
+        "m5": 117.4828340593,
+        "m15": 391.0824142797,
+        "m30": 653.1263767801,
+        "h1": 2001.8712112776,
+        "h6": 34003.6676368137,
+        "h24": 764302.018623439
+      },
+      "priceChangePct": {
+        "m5": 0.059,
+        "m15": 2.328,
+        "m30": -1.717,
+        "h1": 1.779,
+        "h6": 19.202,
+        "h24": 34.647
+      },
+      "transactions": {
+        "m5": {
+          "buys": 1,
+          "sells": 1,
+          "buyers": 1,
+          "sellers": 1
+        },
+        "m15": {
+          "buys": 6,
+          "sells": 8,
+          "buyers": 6,
+          "sellers": 8
+        },
+        "m30": {
+          "buys": 12,
+          "sells": 17,
+          "buyers": 10,
+          "sellers": 15
+        },
+        "h1": {
+          "buys": 27,
+          "sells": 40,
+          "buyers": 19,
+          "sellers": 31
+        },
+        "h6": {
+          "buys": 405,
+          "sells": 384,
+          "buyers": 244,
+          "sellers": 223
+        },
+        "h24": {
+          "buys": 6655,
+          "sells": 5194,
+          "buyers": 2186,
+          "sellers": 1636
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": null
+    },
+    {
+      "poolAddress": "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
+      "name": "LDR / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+        "symbol": "LDR",
+        "name": "Lean Directory",
+        "coingeckoId": "lean-directory"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.0001253355354924652,
+      "fdvUsd": 119096.447860749,
+      "marketCapUsd": 119096.447860749,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 23998.5164,
+      "poolCreatedAt": "2026-12-09T05:45:26Z",
+      "volumeUsd": {
+        "m5": 439.45836205,
+        "m15": 1419.8133046174,
+        "m30": 3054.1626671224,
+        "h1": 3976.3828762405,
+        "h6": 27843.8417746748,
+        "h24": 129036.493279577
+      },
+      "priceChangePct": {
+        "m5": 1.529,
+        "m15": 4.722,
+        "m30": 4.59,
+        "h1": -5.544,
+        "h6": 4.185,
+        "h24": 22.005
+      },
+      "transactions": {
+        "m5": {
+          "buys": 3,
+          "sells": 5,
+          "buyers": 3,
+          "sellers": 5
+        },
+        "m15": {
+          "buys": 22,
+          "sells": 13,
+          "buyers": 20,
+          "sellers": 13
+        },
+        "m30": {
+          "buys": 53,
+          "sells": 22,
+          "buyers": 41,
+          "sellers": 21
+        },
+        "h1": {
+          "buys": 74,
+          "sells": 32,
+          "buyers": 53,
+          "sellers": 28
+        },
+        "h6": {
+          "buys": 358,
+          "sells": 284,
+          "buyers": 197,
+          "sellers": 173
+        },
+        "h24": {
+          "buys": 1458,
+          "sells": 1405,
+          "buyers": 562,
+          "sellers": 602
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": {
+        "id": "lean-directory",
+        "marketCapUsd": 117994,
+        "fdvUsd": 117994,
+        "rank": 5102,
+        "totalVolumeUsd": 130706,
+        "priceUsd": 0.00012418,
+        "priceChange24hPct": 19.56649,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "name": "SI / NVDAx",
+      "dexId": "raydium",
+      "dexName": "Raydium",
+      "base": {
+        "mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+        "symbol": "SI",
+        "name": "Super Inu",
+        "coingeckoId": "super-inu-2"
+      },
+      "quote": {
+        "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+        "symbol": "NVDAx",
+        "name": "NVIDIA xStock"
+      },
+      "priceUsd": 0.015773001471422732,
+      "fdvUsd": 15673731.9776922,
+      "marketCapUsd": 15673969.9326933,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 471859.5757,
+      "poolCreatedAt": "2026-09-21T15:45:01Z",
+      "volumeUsd": {
+        "m5": 71.6957952798,
+        "m15": 462.610026156,
+        "m30": 473.9922057819,
+        "h1": 492.1241569369,
+        "h6": 31944.3171438275,
+        "h24": 329223.922736703
+      },
+      "priceChangePct": {
+        "m5": 3.384,
+        "m15": -0.068,
+        "m30": -0.405,
+        "h1": 0.43,
+        "h6": 2.021,
+        "h24": 14.152
+      },
+      "transactions": {
+        "m5": {
+          "buys": 2,
+          "sells": 1,
+          "buyers": 2,
+          "sellers": 1
+        },
+        "m15": {
+          "buys": 5,
+          "sells": 1,
+          "buyers": 4,
+          "sellers": 1
+        },
+        "m30": {
+          "buys": 6,
+          "sells": 1,
+          "buyers": 5,
+          "sellers": 1
+        },
+        "h1": {
+          "buys": 7,
+          "sells": 1,
+          "buyers": 6,
+          "sellers": 1
+        },
+        "h6": {
+          "buys": 56,
+          "sells": 64,
+          "buyers": 40,
+          "sellers": 25
+        },
+        "h24": {
+          "buys": 607,
+          "sells": 722,
+          "buyers": 238,
+          "sellers": 293
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": {
+        "id": "super-inu-2",
+        "marketCapUsd": 15351391,
+        "fdvUsd": 15351391,
+        "rank": 825,
+        "totalVolumeUsd": 3208356,
+        "priceUsd": 0.01544838,
+        "priceChange24hPct": 10.39702,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE",
+      "name": "PONKE / SOL",
+      "dexId": "raydium",
+      "dexName": "Raydium",
+      "base": {
+        "mint": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
+        "symbol": "PONKE",
+        "name": "Ponke",
+        "coingeckoId": "ponke"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.01713411889204782,
+      "fdvUsd": 9518975.29131994,
+      "marketCapUsd": 9518975.29131995,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 971217.0041,
+      "poolCreatedAt": "2023-12-24T04:10:28Z",
+      "volumeUsd": {
+        "m5": 1176.3970393897,
+        "m15": 11594.8455014948,
+        "m30": 19376.6097999479,
+        "h1": 35780.1063996653,
+        "h6": 274636.915656729,
+        "h24": 1097440.24382803
+      },
+      "priceChangePct": {
+        "m5": 0.049,
+        "m15": -2.323,
+        "m30": -1.248,
+        "h1": -5.506,
+        "h6": -9.794,
+        "h24": 54.77
+      },
+      "transactions": {
+        "m5": {
+          "buys": 19,
+          "sells": 9,
+          "buyers": 8,
+          "sellers": 8
+        },
+        "m15": {
+          "buys": 67,
+          "sells": 27,
+          "buyers": 32,
+          "sellers": 18
+        },
+        "m30": {
+          "buys": 100,
+          "sells": 51,
+          "buyers": 43,
+          "sellers": 27
+        },
+        "h1": {
+          "buys": 290,
+          "sells": 104,
+          "buyers": 73,
+          "sellers": 39
+        },
+        "h6": {
+          "buys": 2074,
+          "sells": 1559,
+          "buyers": 245,
+          "sellers": 233
+        },
+        "h24": {
+          "buys": 5673,
+          "sells": 5217,
+          "buyers": 563,
+          "sellers": 686
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": {
+        "id": "ponke",
+        "marketCapUsd": 9443581,
+        "fdvUsd": 9443581,
+        "rank": 1085,
+        "totalVolumeUsd": 4546698,
+        "priceUsd": 0.01699917,
+        "priceChange24hPct": 51.78365,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
+      "name": "bob / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+        "symbol": "bob",
+        "name": "bob",
+        "coingeckoId": null
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.000044909212837241876,
+      "fdvUsd": 44124.1106389206,
+      "marketCapUsd": null,
+      "marketCapSource": null,
+      "reserveUsd": 15257.2581,
+      "poolCreatedAt": "2026-12-10T16:28:18Z",
+      "volumeUsd": {
+        "m5": 1103.6814353226,
+        "m15": 2457.3411583536,
+        "m30": 4327.9055440508,
+        "h1": 11517.3746589756,
+        "h6": 64929.3508135886,
+        "h24": 561839.778865929
+      },
+      "priceChangePct": {
+        "m5": 2.302,
+        "m15": 16.753,
+        "m30": 13.616,
+        "h1": -5.124,
+        "h6": -56.513,
+        "h24": -61.899
+      },
+      "transactions": {
+        "m5": {
+          "buys": 4,
+          "sells": 13,
+          "buyers": 4,
+          "sellers": 9
+        },
+        "m15": {
+          "buys": 19,
+          "sells": 33,
+          "buyers": 15,
+          "sellers": 27
+        },
+        "m30": {
+          "buys": 51,
+          "sells": 53,
+          "buyers": 36,
+          "sellers": 42
+        },
+        "h1": {
+          "buys": 140,
+          "sells": 127,
+          "buyers": 83,
+          "sellers": 96
+        },
+        "h6": {
+          "buys": 869,
+          "sells": 660,
+          "buyers": 375,
+          "sellers": 387
+        },
+        "h24": {
+          "buys": 6757,
+          "sells": 5771,
+          "buyers": 1952,
+          "sellers": 2221
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": null
+    },
+    {
+      "poolAddress": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "name": "CLAUDIA / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+        "symbol": "CLAUDIA",
+        "name": "Claudia",
+        "coingeckoId": "claudia-2"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.011757839987330605,
+      "fdvUsd": 11156368.4773969,
+      "marketCapUsd": 11156368.4801038,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 497820.7774,
+      "poolCreatedAt": "2026-10-07T01:44:30Z",
+      "volumeUsd": {
+        "m5": 315.3031357233,
+        "m15": 5432.0787638005,
+        "m30": 18448.0807955144,
+        "h1": 55104.7771054995,
+        "h6": 228454.836038052,
+        "h24": 810598.870112556
+      },
+      "priceChangePct": {
+        "m5": 0.389,
+        "m15": -1.156,
+        "m30": -3.179,
+        "h1": -1.957,
+        "h6": 10.538,
+        "h24": -0.363
+      },
+      "transactions": {
+        "m5": {
+          "buys": 1,
+          "sells": 1,
+          "buyers": 1,
+          "sellers": 1
+        },
+        "m15": {
+          "buys": 50,
+          "sells": 18,
+          "buyers": 38,
+          "sellers": 14
+        },
+        "m30": {
+          "buys": 117,
+          "sells": 46,
+          "buyers": 79,
+          "sellers": 32
+        },
+        "h1": {
+          "buys": 235,
+          "sells": 250,
+          "buyers": 133,
+          "sellers": 127
+        },
+        "h6": {
+          "buys": 822,
+          "sells": 1109,
+          "buyers": 362,
+          "sellers": 408
+        },
+        "h24": {
+          "buys": 3891,
+          "sells": 3764,
+          "buyers": 1182,
+          "sellers": 1253
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": {
+        "id": "claudia-2",
+        "marketCapUsd": 11120121,
+        "fdvUsd": 11120121,
+        "rank": 975,
+        "totalVolumeUsd": 3199260,
+        "priceUsd": 0.01175226,
+        "priceChange24hPct": -1.50253,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
+      "name": "ETCHY / SOL",
+      "dexId": "meteora",
+      "dexName": "Meteora",
+      "base": {
+        "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+        "symbol": "ETCHY",
+        "name": "Etchy",
+        "coingeckoId": "etchy"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.004607194169826095,
+      "fdvUsd": 4031765.34760944,
+      "marketCapUsd": 4033326.73450422,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 168823.5126,
+      "poolCreatedAt": "2026-11-20T20:35:34Z",
+      "volumeUsd": {
+        "m5": 429.1894120781,
+        "m15": 4415.4580679665,
+        "m30": 8004.053363391,
+        "h1": 20892.0008137743,
+        "h6": 155079.25107525,
+        "h24": 828028.034804065
+      },
+      "priceChangePct": {
+        "m5": -0.033,
+        "m15": -0.989,
+        "m30": -1.203,
+        "h1": 2.092,
+        "h6": -16.862,
+        "h24": -34.794
+      },
+      "transactions": {
+        "m5": {
+          "buys": 2,
+          "sells": 4,
+          "buyers": 2,
+          "sellers": 4
+        },
+        "m15": {
+          "buys": 10,
+          "sells": 9,
+          "buyers": 9,
+          "sellers": 8
+        },
+        "m30": {
+          "buys": 18,
+          "sells": 28,
+          "buyers": 13,
+          "sellers": 19
+        },
+        "h1": {
+          "buys": 54,
+          "sells": 73,
+          "buyers": 26,
+          "sellers": 55
+        },
+        "h6": {
+          "buys": 525,
+          "sells": 472,
+          "buyers": 258,
+          "sellers": 294
+        },
+        "h24": {
+          "buys": 2683,
+          "sells": 2191,
+          "buyers": 967,
+          "sellers": 1085
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": {
+        "id": "etchy",
+        "marketCapUsd": 4082984,
+        "fdvUsd": 4082984,
+        "rank": 1567,
+        "totalVolumeUsd": 1388727,
+        "priceUsd": 0.00466392,
+        "priceChange24hPct": -28.69222,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "name": "CATE / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+        "symbol": "CATE",
+        "name": "Catecoin",
+        "coingeckoId": null
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.019142515118326472,
+      "fdvUsd": 18456039.4870575,
+      "marketCapUsd": 18460591.2464965,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 1233199.9667,
+      "poolCreatedAt": "2026-07-26T16:32:43Z",
+      "volumeUsd": {
+        "m5": 41.7872500214,
+        "m15": 648.8534926578,
+        "m30": 7129.385109966,
+        "h1": 20757.7827051725,
+        "h6": 83773.1364649742,
+        "h24": 406318.894724437
+      },
+      "priceChangePct": {
+        "m5": 0.032,
+        "m15": 0.031,
+        "m30": 0.978,
+        "h1": -0.263,
+        "h6": -1.31,
+        "h24": 2.829
+      },
+      "transactions": {
+        "m5": {
+          "buys": 3,
+          "sells": 4,
+          "buyers": 3,
+          "sellers": 4
+        },
+        "m15": {
+          "buys": 22,
+          "sells": 4,
+          "buyers": 13,
+          "sellers": 4
+        },
+        "m30": {
+          "buys": 95,
+          "sells": 13,
+          "buyers": 53,
+          "sellers": 9
+        },
+        "h1": {
+          "buys": 138,
+          "sells": 36,
+          "buyers": 66,
+          "sellers": 22
+        },
+        "h6": {
+          "buys": 493,
+          "sells": 281,
+          "buyers": 190,
+          "sellers": 147
+        },
+        "h24": {
+          "buys": 1518,
+          "sells": 1599,
+          "buyers": 523,
+          "sellers": 583
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": null
+    },
+    {
+      "poolAddress": "7nVP4qykvMpEuhobyrzCn1TQiz7K8PMK5UXQeeBrZyh",
+      "name": "Aliens / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump",
+        "symbol": "Aliens",
+        "name": "Aliens are real",
+        "coingeckoId": "aliens-are-real"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.0001461841733316121,
+      "fdvUsd": 145482.428811836,
+      "marketCapUsd": 145482.486725806,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 56970.5218,
+      "poolCreatedAt": "2026-02-15T00:08:26Z",
+      "volumeUsd": {
+        "m5": 0.5716459079,
+        "m15": 454.1511770377,
+        "m30": 520.1676509884,
+        "h1": 610.8291744127,
+        "h6": 73649.71259868,
+        "h24": 78336.9047832298
+      },
+      "priceChangePct": {
+        "m5": 0,
+        "m15": -0.374,
+        "m30": 0.536,
+        "h1": 0.451,
+        "h6": 23.919,
+        "h24": 25.806
+      },
+      "transactions": {
+        "m5": {
+          "buys": 1,
+          "sells": 0,
+          "buyers": 1,
+          "sellers": 0
+        },
+        "m15": {
+          "buys": 4,
+          "sells": 2,
+          "buyers": 3,
+          "sellers": 2
+        },
+        "m30": {
+          "buys": 10,
+          "sells": 3,
+          "buyers": 6,
+          "sellers": 3
+        },
+        "h1": {
+          "buys": 18,
+          "sells": 5,
+          "buyers": 13,
+          "sellers": 5
+        },
+        "h6": {
+          "buys": 815,
+          "sells": 687,
+          "buyers": 300,
+          "sellers": 257
+        },
+        "h24": {
+          "buys": 880,
+          "sells": 728,
+          "buyers": 329,
+          "sellers": 274
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": {
+        "id": "aliens-are-real",
+        "marketCapUsd": 147938,
+        "fdvUsd": 147938,
+        "rank": 4785,
+        "totalVolumeUsd": 68071,
+        "priceUsd": 0.00014865,
+        "priceChange24hPct": 28.34083,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "name": "mihao / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+        "symbol": "mihao",
+        "name": "ni hao cat",
+        "coingeckoId": "ni-hao-cat-2"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.0029993192161040898,
+      "fdvUsd": 2825228.21088405,
+      "marketCapUsd": 2825228.71127925,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 206771.1599,
+      "poolCreatedAt": "2026-10-25T16:43:15Z",
+      "volumeUsd": {
+        "m5": 1645.2754768643,
+        "m15": 3646.1513509466,
+        "m30": 6699.5564006666,
+        "h1": 16604.5538657757,
+        "h6": 92322.2488924082,
+        "h24": 292143.573498161
+      },
+      "priceChangePct": {
+        "m5": 1.232,
+        "m15": 1.924,
+        "m30": 4.934,
+        "h1": 5.967,
+        "h6": 6.248,
+        "h24": 21.629
+      },
+      "transactions": {
+        "m5": {
+          "buys": 6,
+          "sells": 19,
+          "buyers": 5,
+          "sellers": 13
+        },
+        "m15": {
+          "buys": 29,
+          "sells": 25,
+          "buyers": 22,
+          "sellers": 19
+        },
+        "m30": {
+          "buys": 49,
+          "sells": 34,
+          "buyers": 33,
+          "sellers": 28
+        },
+        "h1": {
+          "buys": 178,
+          "sells": 159,
+          "buyers": 113,
+          "sellers": 112
+        },
+        "h6": {
+          "buys": 629,
+          "sells": 541,
+          "buyers": 288,
+          "sellers": 306
+        },
+        "h24": {
+          "buys": 2399,
+          "sells": 1638,
+          "buyers": 811,
+          "sellers": 743
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": {
+        "id": "ni-hao-cat-2",
+        "marketCapUsd": 2834354,
+        "fdvUsd": 2834354,
+        "rank": 1816,
+        "totalVolumeUsd": 721452,
+        "priceUsd": 0.00301274,
+        "priceChange24hPct": 20.5872,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "AaCGocTxrRjqqRPsncCAYBGZJPS2faqsJzdpDizFufss",
+      "name": "Punch / SOL",
+      "dexId": "meteora",
+      "dexName": "Meteora",
+      "base": {
+        "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+        "symbol": "Punch",
+        "name": "パンチ",
+        "coingeckoId": "punch-2"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.002774834058218114,
+      "fdvUsd": 2773953.78231618,
+      "marketCapUsd": 2773953.94743197,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 88969.0563,
+      "poolCreatedAt": "2026-02-19T17:18:55Z",
+      "volumeUsd": {
+        "m5": 1897.0566640173,
+        "m15": 10623.0577278572,
+        "m30": 29724.7258632664,
+        "h1": 57008.3578047498,
+        "h6": 536333.452700835,
+        "h24": 3442179.44466783
+      },
+      "priceChangePct": {
+        "m5": -0.836,
+        "m15": 2.56,
+        "m30": 8.277,
+        "h1": 0.063,
+        "h6": -18.953,
+        "h24": 90.047
+      },
+      "transactions": {
+        "m5": {
+          "buys": 17,
+          "sells": 26,
+          "buyers": 16,
+          "sellers": 22
+        },
+        "m15": {
+          "buys": 90,
+          "sells": 134,
+          "buyers": 57,
+          "sellers": 97
+        },
+        "m30": {
+          "buys": 215,
+          "sells": 274,
+          "buyers": 139,
+          "sellers": 186
+        },
+        "h1": {
+          "buys": 443,
+          "sells": 457,
+          "buyers": 249,
+          "sellers": 299
+        },
+        "h6": {
+          "buys": 3608,
+          "sells": 3966,
+          "buyers": 1364,
+          "sellers": 1657
+        },
+        "h24": {
+          "buys": 18578,
+          "sells": 15861,
+          "buyers": 5527,
+          "sellers": 5037
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": {
+        "id": "punch-2",
+        "marketCapUsd": 2788189,
+        "fdvUsd": 2788189,
+        "rank": 1824,
+        "totalVolumeUsd": 17230835,
+        "priceUsd": 0.00278907,
+        "priceChange24hPct": 585.02915,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+      "name": "STONK / SOL",
+      "dexId": "orca",
+      "dexName": "Orca",
+      "base": {
+        "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+        "symbol": "STONK",
+        "name": "STONK",
+        "coingeckoId": "stonk-3"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.052978604925657743,
+      "fdvUsd": 40126995.0666751,
+      "marketCapUsd": 40138513.4410139,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 949323.3755,
+      "poolCreatedAt": "2026-08-05T03:58:13Z",
+      "volumeUsd": {
+        "m5": 4640.9442718243,
+        "m15": 4671.3271098951,
+        "m30": 10572.4703457919,
+        "h1": 14586.6691792699,
+        "h6": 141691.381108406,
+        "h24": 1118406.43412986
+      },
+      "priceChangePct": {
+        "m5": 0.103,
+        "m15": 1.316,
+        "m30": 0.431,
+        "h1": 0.608,
+        "h6": 6.103,
+        "h24": -9.052
+      },
+      "transactions": {
+        "m5": {
+          "buys": 2,
+          "sells": 0,
+          "buyers": 1,
+          "sellers": 0
+        },
+        "m15": {
+          "buys": 3,
+          "sells": 1,
+          "buyers": 2,
+          "sellers": 1
+        },
+        "m30": {
+          "buys": 11,
+          "sells": 1,
+          "buyers": 10,
+          "sellers": 1
+        },
+        "h1": {
+          "buys": 41,
+          "sells": 1,
+          "buyers": 29,
+          "sellers": 1
+        },
+        "h6": {
+          "buys": 496,
+          "sells": 333,
+          "buyers": 231,
+          "sellers": 213
+        },
+        "h24": {
+          "buys": 3123,
+          "sells": 1592,
+          "buyers": 1068,
+          "sellers": 703
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": {
+        "id": "stonk-3",
+        "marketCapUsd": 40006231,
+        "fdvUsd": 40006231,
+        "rank": 425,
+        "totalVolumeUsd": 4209719,
+        "priceUsd": 0.052804,
+        "priceChange24hPct": -9.61179,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "7MhS2vr9PiB1JhAwHUzuesNTrVxmkwVrwyED9YvPPD1K",
+      "name": "Koji / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump",
+        "symbol": "Koji",
+        "name": "Koji",
+        "coingeckoId": null
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.00003114439825060502,
+      "fdvUsd": 31144.39825,
+      "marketCapUsd": null,
+      "marketCapSource": null,
+      "reserveUsd": 10921.4361,
+      "poolCreatedAt": "2026-12-11T09:49:21Z",
+      "volumeUsd": {
+        "m5": 2.7979547583,
+        "m15": 831.6749043612,
+        "m30": 1263.5904446349,
+        "h1": 6773.1664647362,
+        "h6": 61030.5763678184,
+        "h24": 550461.015074458
+      },
+      "priceChangePct": {
+        "m5": 0,
+        "m15": 1.34,
+        "m30": -0.726,
+        "h1": -8.66,
+        "h6": -65.456,
+        "h24": 37.896
+      },
+      "transactions": {
+        "m5": {
+          "buys": 0,
+          "sells": 1,
+          "buyers": 0,
+          "sellers": 1
+        },
+        "m15": {
+          "buys": 13,
+          "sells": 8,
+          "buyers": 9,
+          "sellers": 8
+        },
+        "m30": {
+          "buys": 30,
+          "sells": 24,
+          "buyers": 25,
+          "sellers": 21
+        },
+        "h1": {
+          "buys": 119,
+          "sells": 73,
+          "buyers": 87,
+          "sellers": 60
+        },
+        "h6": {
+          "buys": 1104,
+          "sells": 762,
+          "buyers": 423,
+          "sellers": 412
+        },
+        "h24": {
+          "buys": 10919,
+          "sells": 7516,
+          "buyers": 2721,
+          "sellers": 2303
+        }
+      },
+      "source": "trending_pools p1",
+      "sourceLists": [
+        "trending_pools p1"
+      ],
+      "coingecko": null
+    },
+    {
+      "poolAddress": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
+      "name": "Poppy / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+        "symbol": "Poppy",
+        "name": "Justice For Poppy",
+        "coingeckoId": "justice-for-poppy"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.00023682415635544336,
+      "fdvUsd": 227865.52587846,
+      "marketCapUsd": 227865.559912801,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 39581.9359,
+      "poolCreatedAt": "2026-12-07T15:25:48Z",
+      "volumeUsd": {
+        "m5": 487.0272843601,
+        "m15": 1971.6830989372,
+        "m30": 4511.3746586539,
+        "h1": 5352.7842045791,
+        "h6": 90126.0625734443,
+        "h24": 452334.028153803
+      },
+      "priceChangePct": {
+        "m5": -1.665,
+        "m15": 7.527,
+        "m30": 2.508,
+        "h1": 1.523,
+        "h6": -37.531,
+        "h24": -34.762
+      },
+      "transactions": {
+        "m5": {
+          "buys": 15,
+          "sells": 11,
+          "buyers": 2,
+          "sellers": 10
+        },
+        "m15": {
+          "buys": 55,
+          "sells": 34,
+          "buyers": 12,
+          "sellers": 30
+        },
+        "m30": {
+          "buys": 106,
+          "sells": 59,
+          "buyers": 51,
+          "sellers": 50
+        },
+        "h1": {
+          "buys": 169,
+          "sells": 86,
+          "buyers": 72,
+          "sellers": 68
+        },
+        "h6": {
+          "buys": 1304,
+          "sells": 965,
+          "buyers": 534,
+          "sellers": 511
+        },
+        "h24": {
+          "buys": 6090,
+          "sells": 4489,
+          "buyers": 1426,
+          "sellers": 1612
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "justice-for-poppy",
+        "marketCapUsd": 234377,
+        "fdvUsd": 234377,
+        "rank": 4179,
+        "totalVolumeUsd": 347217,
+        "priceUsd": 0.00024359,
+        "priceChange24hPct": -34.74125,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "9rJezwX6hSnWFgkqtn7sr9nE2ubsz4xEMXnoeFbRrWE9",
+      "name": "CoT / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "5kqi4kDq56H9UfHq14jXtmy189zpyxaYdXCQ4qHvDtHW",
+        "symbol": "CoT",
+        "name": "CoT",
+        "coingeckoId": "crypto-of-thrones"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.004045741992197219,
+      "fdvUsd": 4014112.76510273,
+      "marketCapUsd": 4030144.89338694,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 120317.6817,
+      "poolCreatedAt": "2026-11-20T21:35:05Z",
+      "volumeUsd": {
+        "m5": 0,
+        "m15": 0.9927212186,
+        "m30": 328.8678050339,
+        "h1": 628.6608984668,
+        "h6": 891.6201918896,
+        "h24": 3668.5621664464
+      },
+      "priceChangePct": {
+        "m5": 0,
+        "m15": 0,
+        "m30": -0.585,
+        "h1": -0.685,
+        "h6": 0.669,
+        "h24": -2.841
+      },
+      "transactions": {
+        "m5": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0
+        },
+        "m15": {
+          "buys": 1,
+          "sells": 0,
+          "buyers": 1,
+          "sellers": 0
+        },
+        "m30": {
+          "buys": 3,
+          "sells": 4,
+          "buyers": 3,
+          "sellers": 4
+        },
+        "h1": {
+          "buys": 9,
+          "sells": 6,
+          "buyers": 8,
+          "sellers": 6
+        },
+        "h6": {
+          "buys": 21,
+          "sells": 16,
+          "buyers": 16,
+          "sellers": 15
+        },
+        "h24": {
+          "buys": 73,
+          "sells": 52,
+          "buyers": 54,
+          "sellers": 48
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "crypto-of-thrones",
+        "marketCapUsd": 4017057,
+        "fdvUsd": 4001107,
+        "rank": 1578,
+        "totalVolumeUsd": 3665.02,
+        "priceUsd": 0.0040326,
+        "priceChange24hPct": -2.87223,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "name": "FIONA / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+        "symbol": "FIONA",
+        "name": "Fiona the Hippo",
+        "coingeckoId": "fiona-the-hippo"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.00023619982682327186,
+      "fdvUsd": 232413.687012655,
+      "marketCapUsd": 232413.687152521,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 53508.0843,
+      "poolCreatedAt": "2026-11-19T20:53:29Z",
+      "volumeUsd": {
+        "m5": 196.020956932,
+        "m15": 2896.5977627259,
+        "m30": 5829.4380405603,
+        "h1": 6200.3165721121,
+        "h6": 36654.8089444058,
+        "h24": 196096.778507889
+      },
+      "priceChangePct": {
+        "m5": 0.714,
+        "m15": 4.905,
+        "m30": -1.399,
+        "h1": -4.094,
+        "h6": 0.708,
+        "h24": 19.277
+      },
+      "transactions": {
+        "m5": {
+          "buys": 2,
+          "sells": 0,
+          "buyers": 2,
+          "sellers": 0
+        },
+        "m15": {
+          "buys": 15,
+          "sells": 18,
+          "buyers": 14,
+          "sellers": 15
+        },
+        "m30": {
+          "buys": 31,
+          "sells": 32,
+          "buyers": 29,
+          "sellers": 24
+        },
+        "h1": {
+          "buys": 53,
+          "sells": 38,
+          "buyers": 43,
+          "sellers": 30
+        },
+        "h6": {
+          "buys": 390,
+          "sells": 393,
+          "buyers": 189,
+          "sellers": 192
+        },
+        "h24": {
+          "buys": 2264,
+          "sells": 2057,
+          "buyers": 602,
+          "sellers": 597
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "fiona-the-hippo",
+        "marketCapUsd": 232390,
+        "fdvUsd": 232390,
+        "rank": 4190,
+        "totalVolumeUsd": 268285,
+        "priceUsd": 0.00023618,
+        "priceChange24hPct": 19.78085,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "name": "ACT / SOL",
+      "dexId": "raydium",
+      "dexName": "Raydium",
+      "base": {
+        "mint": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+        "symbol": "ACT",
+        "name": "Act I : The AI Prophecy",
+        "coingeckoId": "act-i-the-ai-prophecy"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.012191108456305624,
+      "fdvUsd": 11559888.755095,
+      "marketCapUsd": 11559888.755095,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 1215749.0911,
+      "poolCreatedAt": "2024-10-19T11:36:39Z",
+      "volumeUsd": {
+        "m5": 293.8223812535,
+        "m15": 477.4003021886,
+        "m30": 2646.2683262164,
+        "h1": 4936.1613265188,
+        "h6": 31266.2723775301,
+        "h24": 960124.46138177
+      },
+      "priceChangePct": {
+        "m5": 0.011,
+        "m15": 0.322,
+        "m30": 0.051,
+        "h1": -0.082,
+        "h6": 0.106,
+        "h24": 4.296
+      },
+      "transactions": {
+        "m5": {
+          "buys": 8,
+          "sells": 0,
+          "buyers": 2,
+          "sellers": 0
+        },
+        "m15": {
+          "buys": 9,
+          "sells": 3,
+          "buyers": 3,
+          "sellers": 3
+        },
+        "m30": {
+          "buys": 10,
+          "sells": 67,
+          "buyers": 4,
+          "sellers": 5
+        },
+        "h1": {
+          "buys": 33,
+          "sells": 77,
+          "buyers": 12,
+          "sellers": 8
+        },
+        "h6": {
+          "buys": 322,
+          "sells": 513,
+          "buyers": 43,
+          "sellers": 35
+        },
+        "h24": {
+          "buys": 6228,
+          "sells": 5995,
+          "buyers": 232,
+          "sellers": 249
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "act-i-the-ai-prophecy",
+        "marketCapUsd": 11534632,
+        "fdvUsd": 11534632,
+        "rank": 955,
+        "totalVolumeUsd": 11984716,
+        "priceUsd": 0.01216447,
+        "priceChange24hPct": 4.03563,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "name": "ZEC / SOL",
+      "dexId": "orca",
+      "dexName": "Orca",
+      "base": {
+        "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "coingeckoId": "omnibridge-bridged-zcash-solana"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 721.6184990887707,
+      "fdvUsd": 76060006.1637763,
+      "marketCapUsd": 76052924.1706656,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 2791527.3593,
+      "poolCreatedAt": "2026-05-09T02:35:31Z",
+      "volumeUsd": {
+        "m5": 1893.4273865608,
+        "m15": 9198.3658947682,
+        "m30": 22781.8179968892,
+        "h1": 50943.6053554287,
+        "h6": 1094003.9893222,
+        "h24": 5635660.21361696
+      },
+      "priceChangePct": {
+        "m5": 0.003,
+        "m15": 0.211,
+        "m30": 0.215,
+        "h1": 0.47,
+        "h6": 2.905,
+        "h24": -3.093
+      },
+      "transactions": {
+        "m5": {
+          "buys": 5,
+          "sells": 0,
+          "buyers": 3,
+          "sellers": 0
+        },
+        "m15": {
+          "buys": 6,
+          "sells": 27,
+          "buyers": 4,
+          "sellers": 17
+        },
+        "m30": {
+          "buys": 12,
+          "sells": 54,
+          "buyers": 6,
+          "sellers": 25
+        },
+        "h1": {
+          "buys": 31,
+          "sells": 93,
+          "buyers": 12,
+          "sellers": 34
+        },
+        "h6": {
+          "buys": 1313,
+          "sells": 1565,
+          "buyers": 399,
+          "sellers": 373
+        },
+        "h24": {
+          "buys": 5964,
+          "sells": 6462,
+          "buyers": 706,
+          "sellers": 733
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "omnibridge-bridged-zcash-solana",
+        "marketCapUsd": 75833154,
+        "fdvUsd": 75833154,
+        "rank": null,
+        "totalVolumeUsd": 16376756,
+        "priceUsd": 719.48,
+        "priceChange24hPct": -4.03596,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "8ewuF2o8ACro7fqWepZ3tKhkbBjndZU4Ldk9scRPw83d",
+      "name": "swordcat / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "5tCju6YNxHq5zrA6tGndr6F7TK42mpUFmeE31cSFpump",
+        "symbol": "swordcat",
+        "name": "cat wif sword",
+        "coingeckoId": "cat-wif-sword-2"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.0005269817147182616,
+      "fdvUsd": 505845.945507477,
+      "marketCapUsd": 505845.945507477,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 81134.3942,
+      "poolCreatedAt": "2026-09-28T09:13:09Z",
+      "volumeUsd": {
+        "m5": 8.7662224463,
+        "m15": 11.4584589495,
+        "m30": 239.8766190151,
+        "h1": 481.6243906576,
+        "h6": 8524.350909022,
+        "h24": 34537.7256387495
+      },
+      "priceChangePct": {
+        "m5": 0.09,
+        "m15": -1.391,
+        "m30": 0.222,
+        "h1": 0.54,
+        "h6": -2.093,
+        "h24": -3.986
+      },
+      "transactions": {
+        "m5": {
+          "buys": 1,
+          "sells": 3,
+          "buyers": 1,
+          "sellers": 2
+        },
+        "m15": {
+          "buys": 4,
+          "sells": 4,
+          "buyers": 4,
+          "sellers": 3
+        },
+        "m30": {
+          "buys": 6,
+          "sells": 5,
+          "buyers": 6,
+          "sellers": 4
+        },
+        "h1": {
+          "buys": 10,
+          "sells": 16,
+          "buyers": 9,
+          "sellers": 13
+        },
+        "h6": {
+          "buys": 118,
+          "sells": 74,
+          "buyers": 95,
+          "sellers": 58
+        },
+        "h24": {
+          "buys": 354,
+          "sells": 295,
+          "buyers": 205,
+          "sellers": 161
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "cat-wif-sword-2",
+        "marketCapUsd": 511353,
+        "fdvUsd": 511353,
+        "rank": 3321,
+        "totalVolumeUsd": 62934,
+        "priceUsd": 0.00053272,
+        "priceChange24hPct": -2.72586,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+      "name": "Suzy / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+        "symbol": "Suzy",
+        "name": "หมูชาซู",
+        "coingeckoId": "suzy"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.00005345697160214712,
+      "fdvUsd": 53015.409037542,
+      "marketCapUsd": 53015.409037542,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 16708.6325,
+      "poolCreatedAt": "2026-12-04T12:30:50Z",
+      "volumeUsd": {
+        "m5": 22.6137131008,
+        "m15": 22.6137131008,
+        "m30": 382.2348622606,
+        "h1": 1438.0970440772,
+        "h6": 13981.6256528625,
+        "h24": 100755.932809373
+      },
+      "priceChangePct": {
+        "m5": 0,
+        "m15": 0,
+        "m30": -5.553,
+        "h1": -3.12,
+        "h6": 13.036,
+        "h24": -25.993
+      },
+      "transactions": {
+        "m5": {
+          "buys": 1,
+          "sells": 0,
+          "buyers": 1,
+          "sellers": 0
+        },
+        "m15": {
+          "buys": 1,
+          "sells": 0,
+          "buyers": 1,
+          "sellers": 0
+        },
+        "m30": {
+          "buys": 3,
+          "sells": 7,
+          "buyers": 3,
+          "sellers": 5
+        },
+        "h1": {
+          "buys": 17,
+          "sells": 22,
+          "buyers": 11,
+          "sellers": 17
+        },
+        "h6": {
+          "buys": 227,
+          "sells": 251,
+          "buyers": 126,
+          "sellers": 163
+        },
+        "h24": {
+          "buys": 1445,
+          "sells": 1180,
+          "buyers": 517,
+          "sellers": 488
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "suzy",
+        "marketCapUsd": 52907,
+        "fdvUsd": 52907,
+        "rank": 6443,
+        "totalVolumeUsd": 87272,
+        "priceUsd": 0.00005335,
+        "priceChange24hPct": -40.99043,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "name": "JOB / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+        "symbol": "JOB",
+        "name": "DogWifJob",
+        "coingeckoId": "dogwifjob"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.00254095265511449,
+      "fdvUsd": 2496628.08755935,
+      "marketCapUsd": 2496664.74336665,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 179198.2527,
+      "poolCreatedAt": "2026-10-27T19:13:28Z",
+      "volumeUsd": {
+        "m5": 3573.4745166981,
+        "m15": 15939.9752335093,
+        "m30": 37678.6408159568,
+        "h1": 47992.0325802435,
+        "h6": 255040.773008713,
+        "h24": 918226.354519689
+      },
+      "priceChangePct": {
+        "m5": -3.924,
+        "m15": 0.745,
+        "m30": -1.841,
+        "h1": -3.793,
+        "h6": -6.914,
+        "h24": -9.722
+      },
+      "transactions": {
+        "m5": {
+          "buys": 20,
+          "sells": 21,
+          "buyers": 19,
+          "sellers": 20
+        },
+        "m15": {
+          "buys": 94,
+          "sells": 83,
+          "buyers": 59,
+          "sellers": 58
+        },
+        "m30": {
+          "buys": 213,
+          "sells": 180,
+          "buyers": 91,
+          "sellers": 88
+        },
+        "h1": {
+          "buys": 397,
+          "sells": 323,
+          "buyers": 101,
+          "sellers": 103
+        },
+        "h6": {
+          "buys": 2427,
+          "sells": 1951,
+          "buyers": 151,
+          "sellers": 183
+        },
+        "h24": {
+          "buys": 9622,
+          "sells": 7881,
+          "buyers": 356,
+          "sellers": 453
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "dogwifjob",
+        "marketCapUsd": 2588378,
+        "fdvUsd": 2588378,
+        "rank": 1876,
+        "totalVolumeUsd": 909017,
+        "priceUsd": 0.0026572,
+        "priceChange24hPct": -4.80569,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "DNbigxWkHfPoV3e2VXgdAFD1vNHu1tkhNB7qBxYAUFgc",
+      "name": "FUNNY / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+        "symbol": "FUNNY",
+        "name": "Funny Money",
+        "coingeckoId": "funny-money-2"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.00042926361865717555,
+      "fdvUsd": 409202.957222786,
+      "marketCapUsd": 409202.963569957,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 41700.0242,
+      "poolCreatedAt": "2026-12-01T14:40:19Z",
+      "volumeUsd": {
+        "m5": 71.678647897,
+        "m15": 461.0903424989,
+        "m30": 704.3315385077,
+        "h1": 1776.4994499813,
+        "h6": 11600.7474938225,
+        "h24": 54732.7952919794
+      },
+      "priceChangePct": {
+        "m5": -0.331,
+        "m15": -2.993,
+        "m30": -4.751,
+        "h1": -6.433,
+        "h6": -14.778,
+        "h24": -8.173
+      },
+      "transactions": {
+        "m5": {
+          "buys": 90,
+          "sells": 88,
+          "buyers": 90,
+          "sellers": 88
+        },
+        "m15": {
+          "buys": 376,
+          "sells": 369,
+          "buyers": 376,
+          "sellers": 369
+        },
+        "m30": {
+          "buys": 809,
+          "sells": 799,
+          "buyers": 809,
+          "sellers": 799
+        },
+        "h1": {
+          "buys": 1694,
+          "sells": 1658,
+          "buyers": 1694,
+          "sellers": 1658
+        },
+        "h6": {
+          "buys": 10234,
+          "sells": 10034,
+          "buyers": 10222,
+          "sellers": 9996
+        },
+        "h24": {
+          "buys": 41592,
+          "sells": 40748,
+          "buyers": 41418,
+          "sellers": 40361
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "funny-money-2",
+        "marketCapUsd": 410906,
+        "fdvUsd": 410906,
+        "rank": 3557,
+        "totalVolumeUsd": 51737,
+        "priceUsd": 0.0004257,
+        "priceChange24hPct": -7.71017,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+      "name": "JIMMY / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+        "symbol": "JIMMY",
+        "name": "Jimmy Rustles",
+        "coingeckoId": "jimmy-rustles"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.0000815833947495455,
+      "fdvUsd": 76180.7121607208,
+      "marketCapUsd": 76180.759245738,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 26082.702,
+      "poolCreatedAt": "2026-11-23T21:11:11Z",
+      "volumeUsd": {
+        "m5": 132.7400993597,
+        "m15": 396.1395438336,
+        "m30": 1850.2837732369,
+        "h1": 2859.7436575571,
+        "h6": 21255.9267402488,
+        "h24": 84921.9117574953
+      },
+      "priceChangePct": {
+        "m5": -1.472,
+        "m15": 1.565,
+        "m30": 3.144,
+        "h1": 4.496,
+        "h6": -11.503,
+        "h24": -28.309
+      },
+      "transactions": {
+        "m5": {
+          "buys": 1,
+          "sells": 1,
+          "buyers": 1,
+          "sellers": 1
+        },
+        "m15": {
+          "buys": 8,
+          "sells": 7,
+          "buyers": 7,
+          "sellers": 5
+        },
+        "m30": {
+          "buys": 18,
+          "sells": 40,
+          "buyers": 15,
+          "sellers": 36
+        },
+        "h1": {
+          "buys": 48,
+          "sells": 63,
+          "buyers": 43,
+          "sellers": 57
+        },
+        "h6": {
+          "buys": 394,
+          "sells": 225,
+          "buyers": 218,
+          "sellers": 148
+        },
+        "h24": {
+          "buys": 1518,
+          "sells": 929,
+          "buyers": 483,
+          "sellers": 431
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "jimmy-rustles",
+        "marketCapUsd": 76903,
+        "fdvUsd": 76903,
+        "rank": 5799,
+        "totalVolumeUsd": 133571,
+        "priceUsd": 0.00008236,
+        "priceChange24hPct": -27.52012,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "7Hvt1uyg9c6N7oUMujfpmenswfM25zmZPLPe2XGFpAct",
+      "name": "OPENAI / USDC",
+      "dexId": "raydium-clmm",
+      "dexName": "Raydium (CLMM)",
+      "base": {
+        "mint": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
+        "symbol": "OPENAI",
+        "name": "OpenAI PreStocks",
+        "coingeckoId": "openai-prestocks-2"
+      },
+      "quote": {
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "symbol": "USDC",
+        "name": "USD Coin"
+      },
+      "priceUsd": 1519.5867532713564,
+      "fdvUsd": 2103157.5378794,
+      "marketCapUsd": 2103159.12600104,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 355559.6476,
+      "poolCreatedAt": "2026-11-06T16:58:01Z",
+      "volumeUsd": {
+        "m5": 28.2482728531,
+        "m15": 127.9680473482,
+        "m30": 2581.1891764497,
+        "h1": 21203.0585455261,
+        "h6": 559737.296653785,
+        "h24": 1390847.3910918
+      },
+      "priceChangePct": {
+        "m5": 0,
+        "m15": -0.451,
+        "m30": 1.283,
+        "h1": -2.797,
+        "h6": 7.57,
+        "h24": 14.782
+      },
+      "transactions": {
+        "m5": {
+          "buys": 1,
+          "sells": 0,
+          "buyers": 1,
+          "sellers": 0
+        },
+        "m15": {
+          "buys": 2,
+          "sells": 2,
+          "buyers": 2,
+          "sellers": 2
+        },
+        "m30": {
+          "buys": 22,
+          "sells": 17,
+          "buyers": 16,
+          "sellers": 13
+        },
+        "h1": {
+          "buys": 33,
+          "sells": 108,
+          "buyers": 24,
+          "sellers": 56
+        },
+        "h6": {
+          "buys": 6620,
+          "sells": 5884,
+          "buyers": 2377,
+          "sellers": 2276
+        },
+        "h24": {
+          "buys": 16668,
+          "sells": 15035,
+          "buyers": 4975,
+          "sellers": 4663
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "openai-prestocks-2",
+        "marketCapUsd": 1396642,
+        "fdvUsd": 1396642,
+        "rank": 2375,
+        "totalVolumeUsd": 1950465,
+        "priceUsd": 1009.11,
+        "priceChange24hPct": 13.13147,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+      "name": "SPCX / USDC",
+      "dexId": "raydium-clmm",
+      "dexName": "Raydium (CLMM)",
+      "base": {
+        "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+        "symbol": "SPCX",
+        "name": "SpaceX - Backpack Securities",
+        "coingeckoId": "spacex-backpack-securities"
+      },
+      "quote": {
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "symbol": "USDC",
+        "name": "USD Coin"
+      },
+      "priceUsd": 144.25374564193848,
+      "fdvUsd": 15043181.3046018,
+      "marketCapUsd": 15072870.4488544,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 2722218.401,
+      "poolCreatedAt": "2026-06-12T15:57:12Z",
+      "volumeUsd": {
+        "m5": 0.07328090279,
+        "m15": 450.0610857239,
+        "m30": 6086.9508350286,
+        "h1": 47624.3203314015,
+        "h6": 845202.136076465,
+        "h24": 3976166.76298555
+      },
+      "priceChangePct": {
+        "m5": 0,
+        "m15": 0.215,
+        "m30": 0.127,
+        "h1": 0.131,
+        "h6": 2.779,
+        "h24": 6.172
+      },
+      "transactions": {
+        "m5": {
+          "buys": 0,
+          "sells": 1,
+          "buyers": 0,
+          "sellers": 1
+        },
+        "m15": {
+          "buys": 4,
+          "sells": 10,
+          "buyers": 4,
+          "sellers": 10
+        },
+        "m30": {
+          "buys": 19,
+          "sells": 77,
+          "buyers": 19,
+          "sellers": 43
+        },
+        "h1": {
+          "buys": 153,
+          "sells": 159,
+          "buyers": 74,
+          "sellers": 103
+        },
+        "h6": {
+          "buys": 2002,
+          "sells": 2087,
+          "buyers": 777,
+          "sellers": 1080
+        },
+        "h24": {
+          "buys": 13739,
+          "sells": 13300,
+          "buyers": 3701,
+          "sellers": 4194
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "spacex-backpack-securities",
+        "marketCapUsd": 15035984,
+        "fdvUsd": 15035984,
+        "rank": 835,
+        "totalVolumeUsd": 9807503,
+        "priceUsd": 143.9,
+        "priceChange24hPct": 6.08303,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+      "name": "TripleT / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+        "symbol": "TripleT",
+        "name": "Tung Tung Tung Sahur",
+        "coingeckoId": "tung-tung-tung-sahur-2"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.002117590554229346,
+      "fdvUsd": 2117303.18248664,
+      "marketCapUsd": 2117303.18359273,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 255771.4265,
+      "poolCreatedAt": "2026-02-24T08:43:46Z",
+      "volumeUsd": {
+        "m5": 0.005745097289,
+        "m15": 8.7062927114,
+        "m30": 318.1297642073,
+        "h1": 2364.6122496624,
+        "h6": 15572.6464050595,
+        "h24": 97835.9319859907
+      },
+      "priceChangePct": {
+        "m5": 0,
+        "m15": 0.999,
+        "m30": 1.217,
+        "h1": 2.871,
+        "h6": 5.564,
+        "h24": 3.097
+      },
+      "transactions": {
+        "m5": {
+          "buys": 1,
+          "sells": 0,
+          "buyers": 1,
+          "sellers": 0
+        },
+        "m15": {
+          "buys": 1,
+          "sells": 3,
+          "buyers": 1,
+          "sellers": 3
+        },
+        "m30": {
+          "buys": 6,
+          "sells": 10,
+          "buyers": 5,
+          "sellers": 7
+        },
+        "h1": {
+          "buys": 13,
+          "sells": 25,
+          "buyers": 12,
+          "sellers": 17
+        },
+        "h6": {
+          "buys": 108,
+          "sells": 135,
+          "buyers": 54,
+          "sellers": 83
+        },
+        "h24": {
+          "buys": 575,
+          "sells": 544,
+          "buyers": 213,
+          "sellers": 316
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "tung-tung-tung-sahur-2",
+        "marketCapUsd": 2104905,
+        "fdvUsd": 2104905,
+        "rank": 2029,
+        "totalVolumeUsd": 151267,
+        "priceUsd": 0.00210519,
+        "priceChange24hPct": 3.16046,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "6e7V9eegCHw997T72MxgwwJipZ6GJyZF8NvjkzT1rvpN",
+      "name": "ANSEM / SOL",
+      "dexId": "meteora",
+      "dexName": "Meteora",
+      "base": {
+        "mint": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+        "symbol": "ANSEM",
+        "name": "The Black Bull",
+        "coingeckoId": "the-black-bull"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.017334233360946926,
+      "fdvUsd": 17288310.0053633,
+      "marketCapUsd": 17288516.15798,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 106309.491,
+      "poolCreatedAt": "2026-06-28T06:38:56Z",
+      "volumeUsd": {
+        "m5": 53.857900518,
+        "m15": 730.1987781232,
+        "m30": 1407.7751131181,
+        "h1": 11687.7712996119,
+        "h6": 34333.527755038,
+        "h24": 189247.131708403
+      },
+      "priceChangePct": {
+        "m5": -0.026,
+        "m15": -0.395,
+        "m30": -0.425,
+        "h1": -1.692,
+        "h6": -6.622,
+        "h24": -1.905
+      },
+      "transactions": {
+        "m5": {
+          "buys": 4,
+          "sells": 0,
+          "buyers": 3,
+          "sellers": 0
+        },
+        "m15": {
+          "buys": 14,
+          "sells": 10,
+          "buyers": 11,
+          "sellers": 9
+        },
+        "m30": {
+          "buys": 17,
+          "sells": 20,
+          "buyers": 13,
+          "sellers": 16
+        },
+        "h1": {
+          "buys": 114,
+          "sells": 41,
+          "buyers": 76,
+          "sellers": 33
+        },
+        "h6": {
+          "buys": 400,
+          "sells": 230,
+          "buyers": 156,
+          "sellers": 136
+        },
+        "h24": {
+          "buys": 1664,
+          "sells": 1290,
+          "buyers": 460,
+          "sellers": 496
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "the-black-bull",
+        "marketCapUsd": 7752807,
+        "fdvUsd": 17292888,
+        "rank": 1206,
+        "totalVolumeUsd": 910173,
+        "priceUsd": 0.01733882,
+        "priceChange24hPct": -4.51589,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "HNPsPeDXAPN5keviUiJjzpGfATPNZb5PKpxtg1ex6kLp",
+      "name": "Punch / SOL",
+      "dexId": "meteora",
+      "dexName": "Meteora",
+      "base": {
+        "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+        "symbol": "Punch",
+        "name": "パンチ",
+        "coingeckoId": "punch-2"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.0028054405917570355,
+      "fdvUsd": 2804550.60683912,
+      "marketCapUsd": 2804550.77377614,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 110962.0455,
+      "poolCreatedAt": "2026-02-14T11:42:00Z",
+      "volumeUsd": {
+        "m5": 1823.4251410418,
+        "m15": 6434.0845255469,
+        "m30": 12811.3601306304,
+        "h1": 20248.5695089905,
+        "h6": 267513.692113164,
+        "h24": 1579682.95590447
+      },
+      "priceChangePct": {
+        "m5": 2.691,
+        "m15": 6.664,
+        "m30": 4.305,
+        "h1": 2.227,
+        "h6": -17.577,
+        "h24": 575.47
+      },
+      "transactions": {
+        "m5": {
+          "buys": 1,
+          "sells": 3,
+          "buyers": 1,
+          "sellers": 3
+        },
+        "m15": {
+          "buys": 30,
+          "sells": 8,
+          "buyers": 26,
+          "sellers": 8
+        },
+        "m30": {
+          "buys": 36,
+          "sells": 21,
+          "buyers": 30,
+          "sellers": 18
+        },
+        "h1": {
+          "buys": 60,
+          "sells": 42,
+          "buyers": 50,
+          "sellers": 34
+        },
+        "h6": {
+          "buys": 569,
+          "sells": 489,
+          "buyers": 322,
+          "sellers": 269
+        },
+        "h24": {
+          "buys": 4672,
+          "sells": 2961,
+          "buyers": 1650,
+          "sellers": 1190
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "punch-2",
+        "marketCapUsd": 2788189,
+        "fdvUsd": 2788189,
+        "rank": 1824,
+        "totalVolumeUsd": 17230835,
+        "priceUsd": 0.00278907,
+        "priceChange24hPct": 585.02915,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
+      "name": "KMNO / USDC",
+      "dexId": "orca",
+      "dexName": "Orca",
+      "base": {
+        "mint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+        "symbol": "KMNO",
+        "name": "Kamino",
+        "coingeckoId": "kamino"
+      },
+      "quote": {
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "symbol": "USDC",
+        "name": "USD Coin"
+      },
+      "priceUsd": 0.018359009707041372,
+      "fdvUsd": 183781936.084319,
+      "marketCapUsd": 113857214.335127,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 1154483.3716,
+      "poolCreatedAt": "2024-10-10T09:20:00Z",
+      "volumeUsd": {
+        "m5": 1493.0064757599,
+        "m15": 6724.7683809117,
+        "m30": 16384.8601356523,
+        "h1": 33149.5084332651,
+        "h6": 220262.668837681,
+        "h24": 1631520.84253674
+      },
+      "priceChangePct": {
+        "m5": 0.143,
+        "m15": -0.035,
+        "m30": 0.276,
+        "h1": -0.039,
+        "h6": -0.047,
+        "h24": 0.173
+      },
+      "transactions": {
+        "m5": {
+          "buys": 14,
+          "sells": 9,
+          "buyers": 7,
+          "sellers": 6
+        },
+        "m15": {
+          "buys": 56,
+          "sells": 54,
+          "buyers": 28,
+          "sellers": 25
+        },
+        "m30": {
+          "buys": 143,
+          "sells": 108,
+          "buyers": 50,
+          "sellers": 38
+        },
+        "h1": {
+          "buys": 238,
+          "sells": 166,
+          "buyers": 90,
+          "sellers": 48
+        },
+        "h6": {
+          "buys": 1746,
+          "sells": 1220,
+          "buyers": 435,
+          "sellers": 179
+        },
+        "h24": {
+          "buys": 9952,
+          "sells": 10365,
+          "buyers": 1114,
+          "sellers": 964
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "kamino",
+        "marketCapUsd": 113518436,
+        "fdvUsd": 183235099,
+        "rank": 214,
+        "totalVolumeUsd": 3498759,
+        "priceUsd": 0.01832359,
+        "priceChange24hPct": -0.21857,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+      "name": "Pois / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+        "symbol": "Pois",
+        "name": "Pois",
+        "coingeckoId": "pois"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.0005565088049977538,
+      "fdvUsd": 555603.463461873,
+      "marketCapUsd": 555603.464149652,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 68400.2096,
+      "poolCreatedAt": "2025-09-25T05:26:21Z",
+      "volumeUsd": {
+        "m5": 652.6104247496,
+        "m15": 1345.1068072398,
+        "m30": 2869.8132061563,
+        "h1": 11610.2874558951,
+        "h6": 59465.2577697889,
+        "h24": 440844.776714547
+      },
+      "priceChangePct": {
+        "m5": -1.674,
+        "m15": -0.532,
+        "m30": 2.305,
+        "h1": 1.761,
+        "h6": -5.835,
+        "h24": -40.188
+      },
+      "transactions": {
+        "m5": {
+          "buys": 4,
+          "sells": 5,
+          "buyers": 4,
+          "sellers": 5
+        },
+        "m15": {
+          "buys": 9,
+          "sells": 19,
+          "buyers": 8,
+          "sellers": 19
+        },
+        "m30": {
+          "buys": 23,
+          "sells": 55,
+          "buyers": 18,
+          "sellers": 48
+        },
+        "h1": {
+          "buys": 88,
+          "sells": 137,
+          "buyers": 68,
+          "sellers": 105
+        },
+        "h6": {
+          "buys": 652,
+          "sells": 553,
+          "buyers": 293,
+          "sellers": 302
+        },
+        "h24": {
+          "buys": 3528,
+          "sells": 3157,
+          "buyers": 1095,
+          "sellers": 1166
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "pois",
+        "marketCapUsd": 561083,
+        "fdvUsd": 561083,
+        "rank": 3230,
+        "totalVolumeUsd": 634081,
+        "priceUsd": 0.000562,
+        "priceChange24hPct": -39.81893,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+      "name": "AgenC / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+        "symbol": "AgenC",
+        "name": "AgenC",
+        "coingeckoId": "agenc"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.0011166997857036064,
+      "fdvUsd": 1116598.57636727,
+      "marketCapUsd": 1116598.57636727,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 124151.3333,
+      "poolCreatedAt": "2026-05-01T00:05:27Z",
+      "volumeUsd": {
+        "m5": 1192.0386511308,
+        "m15": 1321.6359267126,
+        "m30": 2139.4282068345,
+        "h1": 2651.3323117445,
+        "h6": 10408.2893764699,
+        "h24": 67545.5527303584
+      },
+      "priceChangePct": {
+        "m5": -0.288,
+        "m15": 1.452,
+        "m30": -0.075,
+        "h1": -0.939,
+        "h6": -7.999,
+        "h24": -9.088
+      },
+      "transactions": {
+        "m5": {
+          "buys": 2,
+          "sells": 6,
+          "buyers": 2,
+          "sellers": 6
+        },
+        "m15": {
+          "buys": 3,
+          "sells": 9,
+          "buyers": 3,
+          "sellers": 9
+        },
+        "m30": {
+          "buys": 30,
+          "sells": 11,
+          "buyers": 28,
+          "sellers": 11
+        },
+        "h1": {
+          "buys": 66,
+          "sells": 14,
+          "buyers": 46,
+          "sellers": 14
+        },
+        "h6": {
+          "buys": 389,
+          "sells": 77,
+          "buyers": 165,
+          "sellers": 58
+        },
+        "h24": {
+          "buys": 1569,
+          "sells": 538,
+          "buyers": 403,
+          "sellers": 247
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "agenc",
+        "marketCapUsd": 1107569,
+        "fdvUsd": 1107569,
+        "rank": 2566,
+        "totalVolumeUsd": 71697,
+        "priceUsd": 0.00110767,
+        "priceChange24hPct": -10.26898,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL",
+      "name": "OpiumBird / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR",
+        "symbol": "OpiumBird",
+        "name": "Opium Bird",
+        "coingeckoId": "opium-bird"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.0006115617872482474,
+      "fdvUsd": 610205.896356907,
+      "marketCapUsd": 610205.896356907,
+      "marketCapSource": "GeckoTerminal",
+      "reserveUsd": 72813.1745,
+      "poolCreatedAt": "2026-01-23T21:17:03Z",
+      "volumeUsd": {
+        "m5": 14.8596383391,
+        "m15": 690.1166050603,
+        "m30": 1655.9666154942,
+        "h1": 3974.7940533871,
+        "h6": 28155.7049640597,
+        "h24": 182263.452988754
+      },
+      "priceChangePct": {
+        "m5": 0,
+        "m15": -1.712,
+        "m30": -5.273,
+        "h1": -1.903,
+        "h6": 30.001,
+        "h24": 9.648
+      },
+      "transactions": {
+        "m5": {
+          "buys": 1,
+          "sells": 0,
+          "buyers": 1,
+          "sellers": 0
+        },
+        "m15": {
+          "buys": 5,
+          "sells": 4,
+          "buyers": 5,
+          "sellers": 3
+        },
+        "m30": {
+          "buys": 16,
+          "sells": 22,
+          "buyers": 13,
+          "sellers": 18
+        },
+        "h1": {
+          "buys": 34,
+          "sells": 39,
+          "buyers": 25,
+          "sellers": 28
+        },
+        "h6": {
+          "buys": 155,
+          "sells": 295,
+          "buyers": 80,
+          "sellers": 183
+        },
+        "h24": {
+          "buys": 1706,
+          "sells": 1715,
+          "buyers": 781,
+          "sellers": 775
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": {
+        "id": "opium-bird",
+        "marketCapUsd": 670897,
+        "fdvUsd": 670897,
+        "rank": 3054,
+        "totalVolumeUsd": 228319,
+        "priceUsd": 0.00067239,
+        "priceChange24hPct": 18.10537,
+        "lastUpdated": "2026-12-12T01:47:42.000Z"
+      }
+    },
+    {
+      "poolAddress": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
+      "name": "TA / SOL",
+      "dexId": "pumpswap",
+      "dexName": "PumpSwap",
+      "base": {
+        "mint": "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU",
+        "symbol": "TA",
+        "name": "Trump Accounts",
+        "coingeckoId": null
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "name": "Wrapped SOL"
+      },
+      "priceUsd": 0.0005621645493797863,
+      "fdvUsd": 538272.644968898,
+      "marketCapUsd": null,
+      "marketCapSource": null,
+      "reserveUsd": 56907.1806,
+      "poolCreatedAt": "2026-12-11T21:16:45Z",
+      "volumeUsd": {
+        "m5": 9674.3316812164,
+        "m15": 77388.9482764044,
+        "m30": 164965.746344173,
+        "h1": 270118.381176278,
+        "h6": 3667783.67373952,
+        "h24": 3667783.67373952
+      },
+      "priceChangePct": {
+        "m5": 7.857,
+        "m15": 4.638,
+        "m30": 8.462,
+        "h1": 24.066,
+        "h6": 3072.143,
+        "h24": 3072.143
+      },
+      "transactions": {
+        "m5": {
+          "buys": 160,
+          "sells": 98,
+          "buyers": 100,
+          "sellers": 72
+        },
+        "m15": {
+          "buys": 929,
+          "sells": 679,
+          "buyers": 411,
+          "sellers": 332
+        },
+        "m30": {
+          "buys": 1941,
+          "sells": 1452,
+          "buyers": 788,
+          "sellers": 633
+        },
+        "h1": {
+          "buys": 3300,
+          "sells": 2530,
+          "buyers": 1184,
+          "sellers": 971
+        },
+        "h6": {
+          "buys": 52174,
+          "sells": 37083,
+          "buyers": 8952,
+          "sellers": 6739
+        },
+        "h24": {
+          "buys": 52174,
+          "sells": 37083,
+          "buyers": 8952,
+          "sellers": 6739
+        }
+      },
+      "source": "trending_pools p2",
+      "sourceLists": [
+        "trending_pools p2"
+      ],
+      "coingecko": null
+    }
+  ]
+}

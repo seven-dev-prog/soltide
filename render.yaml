@@ -1,0 +1,17 @@
+# Render Blueprint. Never put the API key here: COINGECKO_API_KEY is entered
+# only in the dashboard (sync: false) and may be left empty (keyless mode).
+services:
+  - type: web
+    name: soltide
+    runtime: node
+    plan: free
+    buildCommand: echo "zero dependencies - no build step"
+    startCommand: node server.mjs
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "24.22.1"
+      - key: REFRESH_COOLDOWN_SECONDS
+        value: "300"
+      - key: COINGECKO_API_KEY
+        sync: false

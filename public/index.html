@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta name="description" content="Evidence-first Solana trading intelligence: early accumulation, tracked profitable wallets, momentum anomalies, token risk, and a transparent Alpha Score.">
+  <meta name="color-scheme" content="dark">
+  <!-- Product name, tagline and title are set from the single PRODUCT config in app.js. -->
+  <title>Solana Trading Intelligence</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" focusable="false">
+            <path class="tide tide-a" d="M4 14c5-5 10-5 15 0s10 5 17-1"/>
+            <path class="tide tide-b" d="M4 22c5-5 10-5 15 0s10 5 17-1"/>
+            <path class="tide tide-c" d="M4 30c5-5 10-5 15 0s10 5 17-1"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong data-product-name></strong>
+          <small data-product-descriptor></small>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#scanner">Scanner</a>
+        <a href="#detail">Token report</a>
+        <a href="#watchlist">Watchlist</a>
+        <a href="#methodology">Methodology</a>
+      </nav>
+
+      <div class="attribution" aria-label="Market data attribution">
+        <span>Data powered by</span>
+        <a href="https://www.coingecko.com" rel="noopener"><img src="/brand/CG-Lockup.svg" alt="CoinGecko" width="112" height="25"></a>
+        <span class="attribution-divider" aria-hidden="true"></span>
+        <span class="attribution-onchain">On-chain data provided by</span>
+        <a href="https://www.geckoterminal.com" rel="noopener"><img src="/brand/GT-Lockup-1.svg" alt="GeckoTerminal" width="118" height="22"></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> Early accumulation intelligence for Solana</p>
+          <h1 id="hero-title" data-product-tagline></h1>
+          <p class="hero-lede">
+            <span data-product-name></span> looks for the sequence that often forms quietly:
+            trading activity changes first, buyers broaden, volume accelerates against its own
+            baseline, and tracked profitable wallets may begin to move — while price has not yet
+            stretched so far that the evidence is only a chase.
+          </p>
+          <p class="hero-honesty">
+            That sequence is <strong>observed evidence, not a prediction</strong>. Every score shows
+            its components, its source, its timestamp, and exactly what data is missing.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#scanner">Open the scanner</a>
+            <a class="button button-ghost" href="#methodology">How the scores work</a>
+          </div>
+        </div>
+
+        <div class="hero-panel" aria-label="How the evidence flow works">
+          <div class="hero-panel-head">
+            <span>Evidence flow</span>
+            <span class="mono">observed · timestamped · explainable</span>
+          </div>
+          <ol class="flow-list">
+            <li>
+              <span class="flow-index">01</span>
+              <div><strong>Activity shifts</strong><small>Volume, buyers and transactions move against a prior baseline.</small></div>
+            </li>
+            <li>
+              <span class="flow-index">02</span>
+              <div><strong>Wallets are checked</strong><small>A tracked cohort with a realised-profit record — never “all smart money”.</small></div>
+            </li>
+            <li>
+              <span class="flow-index">03</span>
+              <div><strong>Risk stays separate</strong><small>Liquidity, concentration and authorities are never averaged away.</small></div>
+            </li>
+            <li>
+              <span class="flow-index">04</span>
+              <div><strong>Alpha shows its work</strong><small>Missing components score zero. Confidence is completeness, not probability.</small></div>
+            </li>
+          </ol>
+          <svg class="tide-chart" viewBox="0 0 520 92" role="img" aria-label="Decorative illustration of a quiet flow building into a wave">
+            <defs>
+              <linearGradient id="tideGradient" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#2dd4bf"/>
+                <stop offset=".62" stop-color="#38bdf8"/>
+                <stop offset="1" stop-color="#a78bfa"/>
+              </linearGradient>
+            </defs>
+            <path class="tide-grid" d="M0 23H520M0 46H520M0 69H520"/>
+            <path class="tide-fill" d="M0 76 C70 78 105 70 150 73 C205 77 235 58 285 61 C340 64 365 30 420 34 C460 37 490 16 520 10 L520 92 L0 92 Z"/>
+            <path class="tide-line" d="M0 76 C70 78 105 70 150 73 C205 77 235 58 285 61 C340 64 365 30 420 34 C460 37 490 16 520 10"/>
+            <circle class="tide-point" cx="285" cy="61" r="4"/>
+            <circle class="tide-point tide-point-late" cx="420" cy="34" r="4"/>
+          </svg>
+          <div class="tide-caption"><span>quiet accumulation</span><span>confirmation</span><span>extension risk</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell status-section" aria-labelledby="status-title">
+      <h2 id="status-title" class="visually-hidden">Data status</h2>
+      <div id="status-bar" class="status-bar" aria-live="polite">
+        <div class="status-item"><span class="status-label">Data mode</span><strong>Connecting…</strong></div>
+        <div class="status-item"><span class="status-label">Snapshot</span><strong>Waiting for the scanner</strong></div>
+        <div class="status-item"><span class="status-label">Coverage</span><strong>—</strong></div>
+      </div>
+      <div id="status-notes"></div>
+    </section>
+
+    <section class="shell section" id="scanner" aria-labelledby="scanner-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">01 · Scanner</p>
+          <h2 id="scanner-title">Where is the tide turning?</h2>
+          <p class="section-lede">
+            A focused scan of Solana pools, screened locally for early accumulation and momentum.
+            Scanner Alpha is provisional: detail-only evidence that has not been fetched yet scores
+            zero rather than being guessed or renormalised.
+          </p>
+        </div>
+        <div class="section-actions">
+          <button class="button button-secondary" id="refresh-button" type="button">
+            <span aria-hidden="true">↻</span> Refresh scan
+          </button>
+          <p class="microcopy" id="refresh-hint">Refreshes are rate-guarded on the server.</p>
+        </div>
+      </div>
+
+      <div class="data-credit">
+        <span>Data powered by</span>
+        <a href="https://www.coingecko.com" rel="noopener"><img src="/brand/CG-Lockup.svg" alt="CoinGecko" width="96" height="21"></a>
+        <span>· On-chain data provided by</span>
+        <a href="https://www.geckoterminal.com" rel="noopener"><img src="/brand/GT-Lockup-1.svg" alt="GeckoTerminal" width="101" height="19"></a>
+        <span id="scanner-credit-time"></span>
+      </div>
+
+      <form id="mint-form" class="mint-form" novalidate>
+        <div>
+          <label for="mint-input">Analyse any Solana mint</label>
+          <p id="mint-help">Paste a token mint address to open its evidence report, even if it is not in the current scan.</p>
+        </div>
+        <div class="mint-controls">
+          <input id="mint-input" name="mint" type="text" inputmode="text" autocomplete="off" spellcheck="false"
+                 placeholder="Token mint address (base58)" aria-describedby="mint-help mint-error">
+          <button class="button button-primary" type="submit">Analyse token</button>
+        </div>
+        <p class="field-error" id="mint-error" role="alert"></p>
+      </form>
+
+      <form id="filters" class="filters" aria-label="Scanner filters">
+        <div class="field field-search">
+          <label for="filter-search">Search</label>
+          <input id="filter-search" type="search" autocomplete="off" placeholder="Symbol, name, mint or pool">
+        </div>
+        <div class="field">
+          <label for="filter-dex">DEX</label>
+          <select id="filter-dex"><option value="">All DEXes</option></select>
+        </div>
+        <div class="field">
+          <label for="filter-liquidity">Min liquidity (USD)</label>
+          <input id="filter-liquidity" type="number" min="0" step="1000" inputmode="decimal" placeholder="Any">
+        </div>
+        <div class="field">
+          <label for="filter-fdv">Max FDV (USD)</label>
+          <input id="filter-fdv" type="number" min="0" step="10000" inputmode="decimal" placeholder="Any">
+        </div>
+        <div class="field">
+          <label for="filter-alpha">Min Alpha</label>
+          <input id="filter-alpha" type="number" min="0" max="100" step="1" inputmode="decimal" placeholder="0">
+        </div>
+        <div class="field">
+          <label for="filter-sort">Sort by</label>
+          <select id="filter-sort">
+            <option value="alpha">Alpha Score</option>
+            <option value="early">Early accumulation</option>
+            <option value="momentum">Volume &amp; momentum</option>
+            <option value="confidence">Data confidence</option>
+            <option value="risk">Lowest observed risk</option>
+            <option value="liquidity">Liquidity</option>
+            <option value="volume1h">1h volume</option>
+            <option value="volume24h">24h volume</option>
+            <option value="newest">Newest pool</option>
+            <option value="fdv">Lowest FDV</option>
+          </select>
+        </div>
+        <button class="button button-ghost filters-clear" id="filters-clear" type="button">Clear</button>
+      </form>
+
+      <div id="scanner-region" aria-live="polite" aria-busy="true">
+        <div class="state-card" role="status">
+          <span class="spinner" aria-hidden="true"></span>
+          <div><strong>Loading the current scan…</strong><p>Reading cached pool data and scoring it locally. No placeholder tokens are shown.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section" id="detail" aria-labelledby="detail-title">
+      <div class="section-head compact">
+        <div>
+          <p class="eyebrow">02 · Token evidence report</p>
+          <h2 id="detail-title">One token, all of the evidence</h2>
+        </div>
+      </div>
+      <div id="detail-region" aria-live="polite">
+        <div class="state-card state-empty">
+          <span class="state-icon" aria-hidden="true">◎</span>
+          <div>
+            <strong>Select a token from the scanner, or paste a mint above.</strong>
+            <p>The report will separate opportunity evidence, token risk and data confidence — and name every panel that could not be verified.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section" id="watchlist" aria-labelledby="watchlist-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">03 · Watchlist &amp; in-app alerts</p>
+          <h2 id="watchlist-title">Keep an eye on the shoreline</h2>
+          <p class="section-lede">
+            Saved only in this browser. Alerts are checked when the app loads or the scan refreshes —
+            there is no account, no background monitoring, and no external notification claim.
+          </p>
+        </div>
+      </div>
+
+      <div class="watch-grid">
+        <div class="panel">
+          <div class="panel-head"><h3>Saved tokens</h3><span class="chip" id="watchlist-count">0 saved</span></div>
+          <div id="watchlist-region"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h3>Alert rules</h3><span class="chip chip-quiet">this browser only</span></div>
+          <form id="alert-settings" class="alert-settings">
+            <div class="field">
+              <label for="alert-alpha">Alert when scanner Alpha reaches</label>
+              <input id="alert-alpha" type="number" min="0" max="100" step="1">
+            </div>
+            <div class="field">
+              <label for="alert-risk">Alert when Risk reaches</label>
+              <input id="alert-risk" type="number" min="0" max="100" step="1">
+            </div>
+            <div class="field">
+              <label for="alert-move">Alert on absolute 1h price move (%)</label>
+              <input id="alert-move" type="number" min="0" step="1">
+            </div>
+            <button class="button button-secondary" type="submit">Save rules</button>
+            <p class="microcopy" id="alert-settings-status" aria-live="polite"></p>
+          </form>
+          <h3 class="subhead">Alerts from the latest checks</h3>
+          <div id="alerts-region" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section" id="methodology" aria-labelledby="methodology-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">04 · Methodology</p>
+          <h2 id="methodology-title">No magic number</h2>
+          <p class="section-lede">
+            Scores on this page are calculated by <span data-product-name></span> from sourced market
+            data; they are not CoinGecko or GeckoTerminal fields, ratings, or endorsements.
+          </p>
+        </div>
+      </div>
+
+      <div class="method-grid">
+        <article class="panel method-card">
+          <p class="card-kicker">Alpha Score · 0–100</p>
+          <h3>Strength of the observed evidence</h3>
+          <ul class="weight-list">
+            <li><span>Early accumulation</span><strong>30</strong></li>
+            <li><span>Tracked profitable-wallet flow</span><strong>25</strong></li>
+            <li><span>Volume &amp; momentum</span><strong>25</strong></li>
+            <li><span>Liquidity quality</span><strong>10</strong></li>
+            <li><span>Price-extension discipline</span><strong>10</strong></li>
+          </ul>
+          <p>Missing evidence earns <strong>zero</strong> and stays visible. The total is never renormalised to look complete.</p>
+        </article>
+
+        <article class="panel method-card">
+          <p class="card-kicker">Risk Score · 0–100</p>
+          <h3>Higher means more observed risk</h3>
+          <p>
+            Thin liquidity, a very young pool, holder or developer concentration, active mint or
+            freeze authority, observed liquidity removal and concentrated activity are reported with
+            the evidence and threshold behind each flag. A serious gate is not cancelled out by momentum.
+          </p>
+          <p>Risk is an evidence summary, not a rug probability.</p>
+        </article>
+
+        <article class="panel method-card">
+          <p class="card-kicker">Data Confidence · 0–100</p>
+          <h3>Completeness, freshness, sample size</h3>
+          <p>
+            Confidence falls when endpoints are unavailable, history is too short, samples are small,
+            or a snapshot is old. It describes how much of the picture could be checked.
+          </p>
+          <p><strong>It is not the probability that a price will rise.</strong></p>
+        </article>
+
+        <article class="panel method-card">
+          <p class="card-kicker">Early accumulation</p>
+          <h3>A sequence, described after it happens</h3>
+          <p>
+            Volume is compared with the median of prior candles, excluding the current window, so a
+            spike does not inflate its own baseline. Buyer breadth, buy pressure, holder change where
+            available, and price extension are read together. Too little history is labelled
+            insufficient — never turned into a spectacular percentage.
+          </p>
+        </article>
+
+        <article class="panel method-card">
+          <p class="card-kicker">Smart money, honestly bounded</p>
+          <h3>A tracked cohort, not the whole ocean</h3>
+          <p>
+            Wallets are discovered from scanned tokens and screened on realised profit record, tokens
+            sold, token win rate and return on bought value. Discovery is biased toward visible tokens;
+            airdrops, transfers, market makers and bots can distort profit records. Without the required
+            data access, the panel stays unavailable instead of inventing wallets.
+          </p>
+        </article>
+
+        <article class="panel method-card">
+          <p class="card-kicker">Limitations</p>
+          <h3>What this cannot prove</h3>
+          <ul class="plain-list">
+            <li>Not every Solana pool or wallet, and not real-time chain surveillance.</li>
+            <li>Patterns can indicate concentrated or suspicious activity; they do not prove wash trading, insiders, or common ownership.</li>
+            <li>FDV is labelled FDV. Pool age is not automatically token age.</li>
+            <li>Some holder, liquidity-event and wallet endpoints are beta, DEX-limited, or key-gated.</li>
+            <li>No wallet connection, swap, custody, backtested return, or profit claim.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="sources-panel">
+        <div>
+          <h3>Sources &amp; times</h3>
+          <p>
+            Each scan and token report carries the server fetch time, data mode, source list and panel
+            status returned with that response. Cached or snapshot data is labelled as such; test
+            fixtures are never displayed as market data.
+          </p>
+        </div>
+        <div class="sources-logos" aria-label="Data providers">
+          <span>Data powered by <a href="https://www.coingecko.com" rel="noopener"><img src="/brand/CG-Lockup.svg" alt="CoinGecko" width="132" height="29"></a></span>
+          <span>On-chain data provided by <a href="https://www.geckoterminal.com" rel="noopener"><img src="/brand/GT-Lockup-1.svg" alt="GeckoTerminal" width="138" height="26"></a></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <strong data-product-name></strong>
+        <span data-product-descriptor></span>
+      </div>
+      <p>Research software, not financial advice. Verify the mint, liquidity and authorities before acting anywhere else.</p>
+      <p class="footer-credit">Data powered by <a href="https://www.coingecko.com" rel="noopener">CoinGecko</a>. On-chain data provided by <a href="https://www.geckoterminal.com" rel="noopener">GeckoTerminal</a>. Not affiliated with or endorsed by either.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="noscript">This research terminal needs JavaScript to load and score market data. No static token data is embedded in the page.</p></noscript>
+</body>
+</html>

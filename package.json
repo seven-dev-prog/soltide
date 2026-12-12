@@ -1,0 +1,13 @@
+{
+  "name": "soltide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SolTide — Solana Trading Intelligence: early accumulation, tracked profitable wallets, volume/momentum anomalies, token risk and a transparent Alpha Score. Data powered by CoinGecko; on-chain data powered by GeckoTerminal.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "snapshot": "node scripts/fetch-snapshot.mjs"
+  }
+}
