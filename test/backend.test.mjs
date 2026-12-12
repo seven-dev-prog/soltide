@@ -237,6 +237,44 @@ test("Analyst detail: holders, unsupported liquidity DEX, cohort flow", async ()
   assert.ok(!JSON.stringify(d.meta.apiCalls).includes("TEST-KEY-123"));
 });
 
+test("cohort discovery: bot-shaped top traders do not eat the PnL cap", async () => {
+  // Regression from the live Analyst test (12 Dec 2026): seenIn+PnL ranking
+  // picked only MEV wallets with millions of trades; all 12 failed the gate.
+  const knownPool = normalizePools(poolPayload(), "t")[0];
+  const bots = "GHJKLMNPQRST".split("").map((c) => c.repeat(32));
+  const human = "z".repeat(32), pnlCalls = []; // not W1: PnL cache is module-level
+  const fetchImpl = async (url) => {
+    if (url.includes("mainnet-beta")) return res(rpcOk);
+    if (url.includes("/ohlcv/")) return res(ohlcvPayload);
+    if (url.includes("/top_traders")) return res({ data: { attributes: { traders: [
+      ...bots.map((address, i) => ({ address, realized_pnl_usd: String(9_000_000 - i),
+        total_buy_count: 400_000, total_sell_count: 400_000 })),
+      { address: human, realized_pnl_usd: "5000", total_buy_count: 3, total_sell_count: 2 },
+    ] } } });
+    if (url.includes("/pnl")) {
+      pnlCalls.push(url);
+      return res(pnlPayload(human,
+        [stat(500, 1000), stat(400, 1000), stat(300, 1000), stat(200, 1000),
+         stat(-100, 1000), stat(-50, 1000)], 1250));
+    }
+    if (url.includes("/holders_chart")) return res({ data: { attributes: { token_holders_list: [] } } });
+    if (url.includes("/top_holders")) return res({ data: { attributes: { holders: [] } } });
+    if (url.includes("/liquidity_events")) return res({}, 400);
+    if (url.includes("/info")) return res({ data: { attributes: { address: MINT } } });
+    if (url.includes("/trades")) return res({ data: [
+      tradeRow(human, QUOTE, MINT, 1000, "2026-12-12T01:10:00Z")] });
+    throw new Error(`unexpected call ${url}`);
+  };
+  const d = await fetchTokenDetail({ mint: MINT, knownPool },
+    { COINGECKO_API_KEY: "TEST-KEY-123" }, { fetchImpl, delayMs: 0 });
+  assert.ok(pnlCalls.some((u) => u.includes(`/wallets/${human}/pnl`)),
+    "human candidate must get a PnL call despite 12 higher-PnL bots");
+  assert.ok(pnlCalls.length <= 12);
+  const h = d.smartMoney.cohort.find((c) => c.wallet === human);
+  assert.equal(h.qualified, true);
+  assert.equal(h.discoveryMaxTokenTrades, 5);
+});
+
 test("server: security headers, containment, 405/400, scanner shape", async (t) => {
   const root = new URL("..", import.meta.url).pathname;
   if (!existsSync(join(root, "lib/analytics.mjs")))
