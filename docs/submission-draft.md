@@ -173,8 +173,10 @@ rejected — never present stubbed or unqualified flow as smart-money flow.
       qualified, flow zero in fetched windows)
 - [x] README live URL + Analyst evidence updated and pushed
 - [x] Final 4 screenshots from the live Analyst deploy in README
-- [x] Demo video made locally: docs/video/soltide-demo.mp4, 104s, captioned
-      slideshow of real live screens, no voiceover
+- [x] Demo video made locally: docs/video/soltide-demo-real.mp4, 151.4s real
+      screen recording of the live app (scanner filter, CATE and KMNO mints
+      typed and analysed live, untrimmed loading), English voiceover and
+      burned captions. Supersedes the earlier slideshow.
 - [ ] Video hosted on YouTube, Loom or X, viewable by anyone with the link
       (needs Seven's account/approval); fill {{VIDEO_URL}}
 - [ ] Re-check every number in this text against the deploy at submit time

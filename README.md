@@ -39,6 +39,11 @@ SolTide is a new project built during the hackathon window (from 1 December
 **Live demo:** https://soltide-production.up.railway.app — Analyst mode,
 deployed on Railway (the app also runs locally in one command, below).
 
+**Demo video:** `docs/video/soltide-demo-real.mp4` — 2m31s real screen
+recording of the live app with English voiceover and captions: scanner
+filtering, then CATE and KMNO mints typed in and analysed live, loading
+shown untrimmed.
+
 ## Screenshots
 
 The deployed app in Analyst mode, captured 12 December 2026: a 60-pool
