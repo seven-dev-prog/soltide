@@ -36,18 +36,19 @@ in-app alerts checked when the app loads or refreshes.
 SolTide is a new project built during the hackathon window (from 1 December
 2026), entered in one track only: **Trading**.
 
-**Live demo:** TODO — add the deployed URL here before submitting (the app
-also runs locally in one command, below).
+**Live demo:** https://soltide-production.up.railway.app — Analyst mode,
+deployed on Railway (the app also runs locally in one command, below).
 
 ## Screenshots
 
-Real keyless data, snapshot fetched 12 December 2026; Analyst-only panels
-show their honest unavailable state.
+The deployed app in Analyst mode, captured 12 December 2026: a 60-pool
+megafilter scan and a live KMNO evidence report (liquidity events honestly
+shown as unsupported for Orca).
 
-![SolTide overview and data status](docs/screenshots/soltide-01-overview.png)
-![Scanner with filters and provisional Alpha shortlist](docs/screenshots/soltide-02-scanner.png)
-![Token evidence report: Alpha, Risk and Data Confidence kept separate](docs/screenshots/soltide-03-token-report.png)
-![Price/volume chart, early accumulation and unavailable smart-money panel](docs/screenshots/soltide-04-chart-early-smart-money.png)
+![SolTide overview and Analyst data status](docs/screenshots/soltide-live-01-overview.png)
+![Scanner with filters and provisional Alpha shortlist](docs/screenshots/soltide-live-02-scanner.png)
+![Token evidence report: Alpha, Risk and Data Confidence kept separate](docs/screenshots/soltide-live-03-token-report.png)
+![Early accumulation evidence and tracked profitable-wallet cohort](docs/screenshots/soltide-live-04-smart-money-risk.png)
 
 ## Run it
 
@@ -160,7 +161,7 @@ sold tokens with realised PnL > 0 / all sold tokens
 ```
 
 It is not per-trade win rate. Qualification requires enough sold tokens,
-positive realised PnL, minimum token win rate, limited profit from tokens sold
+at least $1,000 realised PnL, minimum token win rate, limited profit from tokens sold
 without recorded buys, limited single-token profit concentration, and activity
 below bot-like caps. Checks that cannot be verified do not pass.
 
@@ -182,12 +183,16 @@ the probability that price will rise.
 
 - This is a capped scanner and on-demand token analysis, not continuous
   monitoring of every Solana token or wallet.
-- Analyst Beta endpoints and entitlements must be verified with the deployed
-  key; partial panel failure does not fabricate substitutes. As of
-  12 December 2026 the Analyst panels (holders, top holders, liquidity
-  events, smart-money cohort) are tested against documented shapes and
-  stubbed responses only, not yet against a live Analyst key; the keyless
-  scanner snapshot is real fetched data (dated in the app).
+- Analyst Beta endpoints can change; partial panel failure does not
+  fabricate substitutes. Verified live with the deployed Analyst key on
+  12 December 2026: megafilter scanner (60 pools), and token details where
+  OHLCV, trades, token info, holders chart, top holders, PumpSwap liquidity
+  events, top traders, wallet PnL and the Solana mint check all returned
+  real data (22/22 provider calls HTTP 200 on the first detail). The live
+  test also caught two real flaws, both fixed and regression-tested:
+  bot-shaped MEV wallets eating the capped PnL calls, and wallets with a
+  few dollars of realised PnL qualifying as a track record. Cohort flow is
+  often zero in the fetched 300-trade window, and is shown as zero.
 - Early buyers are not automatically snipers or insiders. Relationship/funding
   graph depth and free-form AI chat are deliberately outside this version.
 - Liquidity events are only supported for some DEXes. Pool reserve is not a
